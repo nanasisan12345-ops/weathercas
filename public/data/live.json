@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-29T09:14:42+09:00",
+  "checked_at": "2026-11-29T16:37:55+09:00",
   "state": "listed",
   "video": {
-    "id": "yrUdQhRIQTM",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年11月29日(日) ／冬型が強まり北日本は雪　関東以西は晴れても寒い〈ウェザーニュースLiVEサンシャイン・岡本結子リサ／山口剛央〉",
+    "id": "cr3ZU8yxEHs",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年11月29日(日)／冬型が強まり北日本は雪　関東以西は晴れても寒い〈ウェザーニュースLiVEアフタヌーン・駒木結衣／内藤邦裕〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-11-28T06:14:51+09:00"
+    "published_at": "2026-11-28T09:27:11+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "B-vpGCSFj9w",
+      "title": "【週刊地震情報】熊本県天草・芦北地方 地震活動が活発な状態続く／海外ではM6.7とM6.5の深発地震が発生",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-11-29T14:09:22+09:00"
+    },
     {
       "id": "vxtmy2-wHLs",
       "title": "【雨雪情報】冬型の気圧配置強まり日本海側で雨や雪 強風にも注意",
@@ -34,13 +40,7 @@
       "title": "【増加傾向】インフルエンザ患者数は５週連続増加　今シーズン最多に",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-11-28T21:24:57+09:00"
-    },
-    {
-      "id": "tt1OW8caO70",
-      "title": "【週間天気】12月スタートは季節外れの暖かさ  20℃超え続出か　鹿児島で25℃なら史上初",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-11-28T19:55:49+09:00"
     }
   ],
-  "archives_checked_at": "2026-11-29T09:14:42+09:00"
+  "archives_checked_at": "2026-11-29T16:37:55+09:00"
 }
