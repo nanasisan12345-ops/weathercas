@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30T01:29:22+09:00",
+  "checked_at": "2026-11-30T07:47:19+09:00",
   "state": "listed",
   "video": {
-    "id": "uDPFZJknRLU",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年11月29日(日)23:00〜／〈ウェザーニュースLiVE〉",
+    "id": "eteIMlhsB4I",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年11月30日(月)／11月最終日は関東以西は晴れて冷え込み強まる〈ウェザーニュースLiVEモーニング・佐藤剣慎／有賀哲夫〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-11-28T23:42:06+09:00"
+    "published_at": "2026-11-29T01:27:03+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "W0gPahUxyss",
+      "title": "【雨雪情報】北日本日本海側は雨や雪が降りやすい状況が続く",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-11-30T07:02:20+09:00"
+    },
     {
       "id": "MJFbluisdTA",
       "title": "【週間天気予報】今週の雨のタイミングは？週末は局地的に激しい雨も",
@@ -34,13 +40,7 @@
       "title": "【週刊地震情報】熊本県天草・芦北地方 地震活動が活発な状態続く／海外ではM6.7とM6.5の深発地震が発生",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-11-29T14:09:22+09:00"
-    },
-    {
-      "id": "vxtmy2-wHLs",
-      "title": "【雨雪情報】冬型の気圧配置強まり日本海側で雨や雪 強風にも注意",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-11-29T07:42:59+09:00"
     }
   ],
-  "archives_checked_at": "2026-11-30T01:29:22+09:00"
+  "archives_checked_at": "2026-11-30T07:47:19+09:00"
 }
