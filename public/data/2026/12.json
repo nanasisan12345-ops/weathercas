@@ -14,7 +14,7 @@
         "raw_caster_id": null,
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-11-30T07:47:19+09:00"
+        "source_checked_at": "2026-11-30T12:45:12+09:00"
       },
       "confirmed": null,
       "status": "unverified",
@@ -34,7 +34,7 @@
         "raw_caster_id": "uozumi",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-11-30T07:47:19+09:00"
+        "source_checked_at": "2026-11-30T12:45:12+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -54,7 +54,47 @@
         "raw_caster_id": "shirai",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-11-30T07:47:19+09:00"
+        "source_checked_at": "2026-11-30T12:45:12+09:00"
+      },
+      "confirmed": null,
+      "status": "scheduled",
+      "youtube_video_id": null,
+      "changes": []
+    },
+    {
+      "id": "2026-12-01T11:00",
+      "date_jst": "2026-12-01",
+      "slot_start_jst": "11:00",
+      "program": "ウェザーニュースLiVE・コーヒータイム",
+      "date_basis": "rolling_schedule",
+      "role": "presenter",
+      "planned": {
+        "caster_id": "komaki",
+        "caster_name": "駒木 結衣",
+        "raw_caster_id": "komaki2018",
+        "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
+        "source_type": "official_schedule",
+        "source_checked_at": "2026-11-30T12:45:12+09:00"
+      },
+      "confirmed": null,
+      "status": "scheduled",
+      "youtube_video_id": null,
+      "changes": []
+    },
+    {
+      "id": "2026-12-01T14:00",
+      "date_jst": "2026-12-01",
+      "slot_start_jst": "14:00",
+      "program": "ウェザーニュースLiVE・アフタヌーン",
+      "date_basis": "rolling_schedule",
+      "role": "presenter",
+      "planned": {
+        "caster_id": "kawabata",
+        "caster_name": "川畑 玲",
+        "raw_caster_id": "kawabata",
+        "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
+        "source_type": "official_schedule",
+        "source_checked_at": "2026-11-30T12:45:12+09:00"
       },
       "confirmed": null,
       "status": "scheduled",

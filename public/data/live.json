@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30T07:47:19+09:00",
+  "checked_at": "2026-11-30T12:45:12+09:00",
   "state": "listed",
   "video": {
-    "id": "eteIMlhsB4I",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年11月30日(月)／11月最終日は関東以西は晴れて冷え込み強まる〈ウェザーニュースLiVEモーニング・佐藤剣慎／有賀哲夫〉",
+    "id": "a6EeFfVU-Gs",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年11月30日(月)／11月最終日は関東以西で晴れ 北日本の日本海側は雨や雪が降りやすい〈ウェザーニュースLiVEコーヒータイム・白井ゆかり／有賀哲夫〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-11-29T01:27:03+09:00"
+    "published_at": "2026-11-29T10:43:02+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "MJylkZ_aPQQ",
+      "title": "【寒暖差の11月】高温傾向解消も12月は再び高温に",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-11-30T10:38:33+09:00"
+    },
     {
       "id": "W0gPahUxyss",
       "title": "【雨雪情報】北日本日本海側は雨や雪が降りやすい状況が続く",
@@ -34,13 +40,7 @@
       "title": "【全国的に気温急上昇】12月初めは季節外れの暖かさ、週末は20℃超えも〈気象予報士解説〉",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-11-29T16:00:15+09:00"
-    },
-    {
-      "id": "B-vpGCSFj9w",
-      "title": "【週刊地震情報】熊本県天草・芦北地方 地震活動が活発な状態続く／海外ではM6.7とM6.5の深発地震が発生",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-11-29T14:09:22+09:00"
     }
   ],
-  "archives_checked_at": "2026-11-30T07:47:19+09:00"
+  "archives_checked_at": "2026-11-30T12:45:12+09:00"
 }

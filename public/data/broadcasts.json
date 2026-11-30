@@ -2052,6 +2052,15 @@
       "forecaster_name": "有賀哲夫",
       "video_id": "eteIMlhsB4I",
       "reference_url": null
+    },
+    {
+      "date_jst": "2026-11-30",
+      "slot_start_jst": "11:00",
+      "program": "コーヒータイム",
+      "caster_name": "白井ゆかり",
+      "forecaster_name": "有賀哲夫",
+      "video_id": "a6EeFfVU-Gs",
+      "reference_url": null
     }
   ]
 }
