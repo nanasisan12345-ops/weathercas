@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30T12:45:12+09:00",
+  "checked_at": "2026-11-30T23:34:08+09:00",
   "state": "listed",
   "video": {
-    "id": "a6EeFfVU-Gs",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年11月30日(月)／11月最終日は関東以西で晴れ 北日本の日本海側は雨や雪が降りやすい〈ウェザーニュースLiVEコーヒータイム・白井ゆかり／有賀哲夫〉",
+    "id": "8W0qu3ClA5k",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年11月30日(月)23:00〜／〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-11-29T10:43:02+09:00"
+    "published_at": "2026-11-29T14:59:59+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
     {
-      "id": "MJylkZ_aPQQ",
-      "title": "【寒暖差の11月】高温傾向解消も12月は再び高温に",
+      "id": "SAyAFK-0qao",
+      "title": "【明日の天気】北海道は雨から雪に変化 午後は気温低下や吹雪による視界不良に注意",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-11-30T10:38:33+09:00"
+      "published_at": "2026-11-30T22:33:07+09:00"
     },
     {
-      "id": "W0gPahUxyss",
-      "title": "【雨雪情報】北日本日本海側は雨や雪が降りやすい状況が続く",
+      "id": "ej72UJUbU8U",
+      "title": "【暖気流入】12月スタートは季節外れの暖かさ",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-11-30T07:02:20+09:00"
+      "published_at": "2026-11-30T22:12:01+09:00"
     },
     {
-      "id": "MJFbluisdTA",
-      "title": "【週間天気予報】今週の雨のタイミングは？週末は局地的に激しい雨も",
+      "id": "ARIQ9ErVYqI",
+      "title": "【明日の気温】12月スタートは東日本や西日本で20℃前後まで気温上昇",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-11-29T21:46:46+09:00"
+      "published_at": "2026-11-30T17:30:15+09:00"
     },
     {
-      "id": "EloEYgfZbVo",
-      "title": "【路面状況の悪化注意】北日本の日本海側中心に雪から雨に／1日の体感差にも要注意",
+      "id": "MPzBfOlAY_Y",
+      "title": "【週間天気予報】今週は天気が周期変化 3日(木)と週末以降は広範囲で雨に",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-11-29T19:59:23+09:00"
+      "published_at": "2026-11-30T14:24:48+09:00"
     },
     {
-      "id": "Eb0vTtWpHQY",
-      "title": "【全国的に気温急上昇】12月初めは季節外れの暖かさ、週末は20℃超えも〈気象予報士解説〉",
+      "id": "F4QV4yT89NQ",
+      "title": "【海外地震】アリューシャン列島 ラット諸島でM7.5の規模の大きな地震 日本への津波被害の心配なし",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-11-29T16:00:15+09:00"
+      "published_at": "2026-11-30T13:23:07+09:00"
     }
   ],
-  "archives_checked_at": "2026-11-30T12:45:12+09:00"
+  "archives_checked_at": "2026-11-30T23:34:08+09:00"
 }

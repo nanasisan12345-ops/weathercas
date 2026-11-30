@@ -2061,6 +2061,15 @@
       "forecaster_name": "有賀哲夫",
       "video_id": "a6EeFfVU-Gs",
       "reference_url": null
+    },
+    {
+      "date_jst": "2026-11-30",
+      "slot_start_jst": "23:00",
+      "program": "【ライブ】最新天気ニュース・地震情報 2026年11月30日(月)23:00〜／〈ウェザーニュースLiVE〉",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "8W0qu3ClA5k",
+      "reference_url": null
     }
   ]
 }
