@@ -1,16 +1,34 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30T23:34:08+09:00",
+  "checked_at": "2026-12-01T14:00:59+09:00",
   "state": "listed",
   "video": {
-    "id": "8W0qu3ClA5k",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年11月30日(月)23:00〜／〈ウェザーニュースLiVE〉",
+    "id": "wi3JDfzZcSo",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月1日(火)／〈ウェザーニュースLiVEアフタヌーン／宇野沢達也〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-11-29T14:59:59+09:00"
+    "published_at": "2026-11-30T13:40:01+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "VTEylJ_ZVtQ",
+      "title": "【荒天】北日本で激しい雷雨や竜巻に警戒　風も強まり北海道は横殴りの雨から吹雪へ変わる",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-01T09:19:33+09:00"
+    },
+    {
+      "id": "BC3ViOkXGRY",
+      "title": "【なんで？】東京など20℃予想",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-01T07:17:46+09:00"
+    },
+    {
+      "id": "i8kvlBe_Mr8",
+      "title": "【大雨対策】もし線状降水帯が発生したら…？「自分・車・おうち」の行動マニュアル〈週刊ぶーしゃのおうち防災〉",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-11-30T23:58:43+09:00"
+    },
     {
       "id": "SAyAFK-0qao",
       "title": "【明日の天気】北海道は雨から雪に変化 午後は気温低下や吹雪による視界不良に注意",
@@ -22,25 +40,7 @@
       "title": "【暖気流入】12月スタートは季節外れの暖かさ",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-11-30T22:12:01+09:00"
-    },
-    {
-      "id": "ARIQ9ErVYqI",
-      "title": "【明日の気温】12月スタートは東日本や西日本で20℃前後まで気温上昇",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-11-30T17:30:15+09:00"
-    },
-    {
-      "id": "MPzBfOlAY_Y",
-      "title": "【週間天気予報】今週は天気が周期変化 3日(木)と週末以降は広範囲で雨に",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-11-30T14:24:48+09:00"
-    },
-    {
-      "id": "F4QV4yT89NQ",
-      "title": "【海外地震】アリューシャン列島 ラット諸島でM7.5の規模の大きな地震 日本への津波被害の心配なし",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-11-30T13:23:07+09:00"
     }
   ],
-  "archives_checked_at": "2026-11-30T23:34:08+09:00"
+  "archives_checked_at": "2026-12-01T14:00:59+09:00"
 }
