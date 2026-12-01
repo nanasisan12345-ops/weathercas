@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-01T14:00:59+09:00",
+  "checked_at": "2026-12-02T08:36:37+09:00",
   "state": "listed",
   "video": {
-    "id": "wi3JDfzZcSo",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月1日(火)／〈ウェザーニュースLiVEアフタヌーン／宇野沢達也〉",
+    "id": "GA3nC32aKL8",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月2日(水) ／西日本は季節外れの陽気が続　くウェザーニュースLiVEサンシャイン・魚住茉由／飯島栄一〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-11-30T13:40:01+09:00"
+    "published_at": "2026-12-01T03:52:28+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
     {
-      "id": "VTEylJ_ZVtQ",
-      "title": "【荒天】北日本で激しい雷雨や竜巻に警戒　風も強まり北海道は横殴りの雨から吹雪へ変わる",
+      "id": "kyKat-22N8M",
+      "title": "【雨の心配は？】関東は午後に雲が広がる",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-01T09:19:33+09:00"
+      "published_at": "2026-12-02T06:59:41+09:00"
     },
     {
-      "id": "BC3ViOkXGRY",
-      "title": "【なんで？】東京など20℃予想",
+      "id": "HzKJbU0tmgI",
+      "title": "【雨情報】3日(木)は広く雨に　北海道は荒天のおそれ",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-01T07:17:46+09:00"
+      "published_at": "2026-12-01T21:29:04+09:00"
     },
     {
-      "id": "i8kvlBe_Mr8",
-      "title": "【大雨対策】もし線状降水帯が発生したら…？「自分・車・おうち」の行動マニュアル〈週刊ぶーしゃのおうち防災〉",
+      "id": "1cuyDxcnpOo",
+      "title": "【週間気温解説】12月としては季節外れの暖かさ続く 西日本・東日本は20℃以上の陽気も",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-11-30T23:58:43+09:00"
+      "published_at": "2026-12-01T19:49:18+09:00"
     },
     {
-      "id": "SAyAFK-0qao",
-      "title": "【明日の天気】北海道は雨から雪に変化 午後は気温低下や吹雪による視界不良に注意",
+      "id": "OKgNlR0VEzE",
+      "title": "【気象解説】北海道は雨から雪に変化 今夜から明日朝にかけて吹雪や路面状況の悪化に注意",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-11-30T22:33:07+09:00"
+      "published_at": "2026-12-01T17:44:38+09:00"
     },
     {
-      "id": "ej72UJUbU8U",
-      "title": "【暖気流入】12月スタートは季節外れの暖かさ",
+      "id": "54vuiw20Q4Y",
+      "title": "【週間天気予報】週末以降は広範囲で雨に 季節外れの強い雨となるおそれも",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-11-30T22:12:01+09:00"
+      "published_at": "2026-12-01T14:23:58+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-01T14:00:59+09:00"
+  "archives_checked_at": "2026-12-02T08:36:37+09:00"
 }

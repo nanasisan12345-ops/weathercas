@@ -2118,11 +2118,65 @@
     },
     {
       "date_jst": "2026-12-01",
+      "slot_start_jst": "05:00",
+      "program": "モーニング",
+      "caster_name": "魚住茉由",
+      "forecaster_name": "飯島栄一",
+      "video_id": "opcNJ6PDS8M",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-01&TO=2026-12-01"
+    },
+    {
+      "date_jst": "2026-12-01",
+      "slot_start_jst": "08:00",
+      "program": "サンシャイン",
+      "caster_name": "白井ゆかり",
+      "forecaster_name": "飯島栄一",
+      "video_id": "EjVCdVDdh8g",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-01&TO=2026-12-01"
+    },
+    {
+      "date_jst": "2026-12-01",
+      "slot_start_jst": "11:00",
+      "program": "コーヒータイム",
+      "caster_name": "駒木結衣",
+      "forecaster_name": "飯島栄一",
+      "video_id": "iRJ66IfUp48",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-01&TO=2026-12-01"
+    },
+    {
+      "date_jst": "2026-12-01",
+      "slot_start_jst": "17:00",
+      "program": "イブニング",
+      "caster_name": "小川千奈",
+      "forecaster_name": "宇野沢達也",
+      "video_id": "V0kaRFVjz4c",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-01&TO=2026-12-01"
+    },
+    {
+      "date_jst": "2026-12-01",
+      "slot_start_jst": "20:00",
+      "program": "ムーン",
+      "caster_name": "山岸愛梨",
+      "forecaster_name": "宇野沢達也",
+      "video_id": "KfPVy5oJzmc",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-01&TO=2026-12-01"
+    },
+    {
+      "date_jst": "2026-12-01",
       "slot_start_jst": null,
       "program": "【ライブ】最新天気ニュース・地震情報 2026年12月1日(火)／〈ウェザーニュースLiVEアフタヌーン／宇野沢達也〉",
       "caster_name": null,
       "forecaster_name": null,
       "video_id": "wi3JDfzZcSo",
+      "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-02",
+      "slot_start_jst": null,
+      "program": "【ライブ】最新天気ニュース・地震情報 2026年12月2日(水) ／西日本は季節外れの陽気が続　くウェザーニュースLiVEサンシャイン・魚住茉由／飯島栄一〉",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "GA3nC32aKL8",
       "reference_url": null
     }
   ]
