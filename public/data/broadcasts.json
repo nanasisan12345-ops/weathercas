@@ -2307,11 +2307,65 @@
     },
     {
       "date_jst": "2026-12-04",
+      "slot_start_jst": "05:00",
+      "program": "モーニング",
+      "caster_name": "佐藤剣慎",
+      "forecaster_name": "有賀哲夫",
+      "video_id": "hMPcKUfo-bI",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-04&TO=2026-12-04"
+    },
+    {
+      "date_jst": "2026-12-04",
+      "slot_start_jst": "08:00",
+      "program": "サンシャイン",
+      "caster_name": "佐藤剣慎",
+      "forecaster_name": "福吉貴文／有賀哲夫",
+      "video_id": "Bny4Vo9H-KI",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-04&TO=2026-12-04"
+    },
+    {
+      "date_jst": "2026-12-04",
+      "slot_start_jst": "11:00",
+      "program": "コーヒータイム",
+      "caster_name": "福吉貴文",
+      "forecaster_name": "有賀哲夫",
+      "video_id": "L1L2WrdHq8I",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-04&TO=2026-12-04"
+    },
+    {
+      "date_jst": "2026-12-04",
+      "slot_start_jst": "14:00",
+      "program": "アフタヌーン",
+      "caster_name": "川畑玲",
+      "forecaster_name": "芳野達郎",
+      "video_id": "L3IHVyQ3Uf4",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-04&TO=2026-12-04"
+    },
+    {
+      "date_jst": "2026-12-04",
       "slot_start_jst": "17:00",
       "program": "イブニング",
       "caster_name": "川畑玲",
       "forecaster_name": "芳野達郎",
       "video_id": "Gt3NZ7qxJ4s",
+      "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-04",
+      "slot_start_jst": "20:00",
+      "program": "ムーン",
+      "caster_name": "本田竜也",
+      "forecaster_name": "芳野達郎",
+      "video_id": "6J-I1Qr7TnM",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-04&TO=2026-12-04"
+    },
+    {
+      "date_jst": "2026-12-04",
+      "slot_start_jst": "23:00",
+      "program": "【ライブ】最新天気ニュース・地震情報 2026年12月4日(金)23:00〜／〈ウェザーニュースLiVE〉",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "qIilh-lrpig",
       "reference_url": null
     }
   ]

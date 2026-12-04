@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04T19:00:08+09:00",
+  "checked_at": "2026-12-05T03:48:17+09:00",
   "state": "listed",
   "video": {
-    "id": "Gt3NZ7qxJ4s",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月4日(金)／〈ウェザーニュースLiVEイブニング・川畑玲／芳野達郎〉",
+    "id": "qIilh-lrpig",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月4日(金)23:00〜／〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-03T16:34:01+09:00"
+    "published_at": "2026-12-03T23:09:35+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "SofxEPuE9kY",
+      "title": "【日曜から広範囲で雨】来週は梅雨のような長雨に／2日間で1か月分の記録超えのおそれも",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-04T22:09:20+09:00"
+    },
+    {
+      "id": "Jp3U-NWfO8s",
+      "title": "【異例の暖かさ】12月に25℃以上の「夏日」予想も！西日本を中心に季節外れの高温へ",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-04T19:28:08+09:00"
+    },
     {
       "id": "i1VUhxVRcJg",
       "title": "【気象庁1か月予報を詳しく解説】西・東日本は平年差+8℃超えの暖かさ、北海道は厳しい寒さへ",
@@ -28,19 +40,7 @@
       "title": "【雪情報】北海道は朝まで強い雪や吹雪に注意 夕方以降は低気圧接近で再び湿った雪へ",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-04T07:09:41+09:00"
-    },
-    {
-      "id": "Hi3TasFPu6M",
-      "title": "【海外天気】オーストラリアに今シーズン初の本格熱波！内陸部は40℃超え、シドニーも38.6℃の猛暑に",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-03T21:46:41+09:00"
-    },
-    {
-      "id": "-BGw43UuGqI",
-      "title": "【週間天気予報】季節外れの高温続く 九州南部では観測史上初の連続夏日か",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-03T20:20:57+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-04T19:00:08+09:00"
+  "archives_checked_at": "2026-12-05T03:48:17+09:00"
 }
