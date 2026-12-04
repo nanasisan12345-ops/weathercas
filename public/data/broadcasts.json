@@ -2304,6 +2304,15 @@
       "forecaster_name": null,
       "video_id": "ptNtieJE6Cs",
       "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-03&TO=2026-12-03"
+    },
+    {
+      "date_jst": "2026-12-04",
+      "slot_start_jst": "17:00",
+      "program": "イブニング",
+      "caster_name": "川畑玲",
+      "forecaster_name": "芳野達郎",
+      "video_id": "Gt3NZ7qxJ4s",
+      "reference_url": null
     }
   ]
 }
