@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-05T03:48:17+09:00",
+  "checked_at": "2026-12-05T10:24:53+09:00",
   "state": "listed",
   "video": {
-    "id": "qIilh-lrpig",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月4日(金)23:00〜／〈ウェザーニュースLiVE〉",
+    "id": "23zh5Gc-NnI",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月5日(土) ／西・東日本はコート要らずの暖かさ　日本海側は傘の出番ウェザーニュースLiVEサンシャイン・福吉貴文／有賀哲夫〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-03T23:09:35+09:00"
+    "published_at": "2026-12-04T03:51:01+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "9kp7MYFHE2c",
+      "title": "【雨情報】北陸など日本海側は天気下り坂 午後は雨の降り出すところも",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-05T07:02:33+09:00"
+    },
     {
       "id": "SofxEPuE9kY",
       "title": "【日曜から広範囲で雨】来週は梅雨のような長雨に／2日間で1か月分の記録超えのおそれも",
@@ -34,13 +40,7 @@
       "title": "【週末の天気】お出かけするなら土曜日！日曜日の雨のタイミングと強い雨のエリアを解説",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-04T13:23:23+09:00"
-    },
-    {
-      "id": "FH4RbULlFiI",
-      "title": "【雪情報】北海道は朝まで強い雪や吹雪に注意 夕方以降は低気圧接近で再び湿った雪へ",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-04T07:09:41+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-05T03:48:17+09:00"
+  "archives_checked_at": "2026-12-05T10:24:53+09:00"
 }
