@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T01:37:42+09:00",
+  "checked_at": "2026-12-07T07:54:58+09:00",
   "state": "listed",
   "video": {
-    "id": "pmvz5oAeilk",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月6日(日)23:00〜／活発な雨雲は西から東へ　近畿から関東で本降りの雨に〈ウェザーニュースLiVE〉",
+    "id": "KuiMH2mTLVw",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月7日(月) ／前線停滞で広く雨 西日本は季節外れの暖かさ〈ウェザーニュースLiVEモーニング・魚住茉由／有賀哲夫〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-05T21:04:21+09:00"
+    "published_at": "2026-12-06T01:30:58+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "mx6fedOjrsk",
+      "title": "【雨情報】一度止んでも油断禁物 午後からは九州北部や中四国へ雨雲拡大",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-07T06:57:25+09:00"
+    },
     {
       "id": "nafKwGFMcMo",
       "title": "【雨情報】西日本で激しい雷雨続く 深夜にかけて東日本も再び雨に",
@@ -34,13 +40,7 @@
       "title": "【週刊地震】アリューシャン列島でM7.4など",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-06T13:31:51+09:00"
-    },
-    {
-      "id": "gYqTSyySbHQ",
-      "title": "【大雨情報】12月として異例の記録的な大雨",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-06T12:54:05+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-07T01:37:42+09:00"
+  "archives_checked_at": "2026-12-07T07:54:58+09:00"
 }
