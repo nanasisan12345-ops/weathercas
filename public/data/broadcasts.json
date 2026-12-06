@@ -2439,6 +2439,15 @@
       "forecaster_name": "山口剛央",
       "video_id": "79S9-oSH35w",
       "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-06",
+      "slot_start_jst": "14:00",
+      "program": "アフタヌーン",
+      "caster_name": "青原桃香",
+      "forecaster_name": "本田竜也",
+      "video_id": "I999iOkCM8g",
+      "reference_url": null
     }
   ]
 }

@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-06T09:14:17+09:00",
+  "checked_at": "2026-12-06T16:44:46+09:00",
   "state": "listed",
   "video": {
-    "id": "79S9-oSH35w",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月6日(日) ／九州北部で線状降水帯が発生のおそれ 大雨に厳重警戒〈ウェザーニュースLiVEサンシャイン・田辺真南葉／山口剛央〉",
+    "id": "I999iOkCM8g",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月6日(日)／九州から四国に活発な雨雲の帯　午後にかけて断続的に激しい雨〈ウェザーニュースLiVEアフタヌーン・青原桃香／本田竜也〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-05T05:06:44+09:00"
+    "published_at": "2026-12-04T10:39:55+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "z0bUu8QhZKE",
+      "title": "【週刊地震】アリューシャン列島でM7.4など",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-06T13:31:51+09:00"
+    },
+    {
+      "id": "gYqTSyySbHQ",
+      "title": "【大雨情報】12月として異例の記録的な大雨",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-06T12:54:05+09:00"
+    },
     {
       "id": "3wdVmGtSmqM",
       "title": "【カミナリ多発】この時期に珍しい雷雲が発達",
@@ -28,19 +40,7 @@
       "title": "【週間天気】前線停滞し梅雨のような長雨に  この雨はいつまで？",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-05T22:38:18+09:00"
-    },
-    {
-      "id": "DjGV_WLcL5c",
-      "title": "【あすの天気】西日本で夏日予想  鹿児島県で25℃なら観測史上初に",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-05T20:26:27+09:00"
-    },
-    {
-      "id": "eN3Z2KpRIyI",
-      "title": "【大雨情報】西日本は季節外れの大雨に注意  災害発生に警戒",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-05T17:52:02+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-06T09:14:17+09:00"
+  "archives_checked_at": "2026-12-06T16:44:46+09:00"
 }
