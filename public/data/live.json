@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-06T03:19:10+09:00",
+  "checked_at": "2026-12-06T09:14:17+09:00",
   "state": "listed",
   "video": {
-    "id": "S3pOWOzWZFE",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月5日(土)23:00〜／西日本は季節外れの大雨に警戒〈ウェザーニュースLiVE〉",
+    "id": "79S9-oSH35w",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月6日(日) ／九州北部で線状降水帯が発生のおそれ 大雨に厳重警戒〈ウェザーニュースLiVEサンシャイン・田辺真南葉／山口剛央〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-04T15:09:58+09:00"
+    "published_at": "2026-12-05T05:06:44+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "3wdVmGtSmqM",
+      "title": "【カミナリ多発】この時期に珍しい雷雲が発達",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-06T08:40:47+09:00"
+    },
+    {
+      "id": "ppdwQYoPRHM",
+      "title": "【雨情報】東北から九州の広い範囲で雨 西日本では局地的に大雨のおそれ",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-06T07:18:17+09:00"
+    },
     {
       "id": "g-6mAR2Ii-I",
       "title": "【週間天気】前線停滞し梅雨のような長雨に  この雨はいつまで？",
@@ -28,19 +40,7 @@
       "title": "【大雨情報】西日本は季節外れの大雨に注意  災害発生に警戒",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-05T17:52:02+09:00"
-    },
-    {
-      "id": "_9_KQ6xsCVw",
-      "title": "【低気圧接近】明日は広範囲で雨 雷を伴って強まるおそれ",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-05T13:06:57+09:00"
-    },
-    {
-      "id": "9kp7MYFHE2c",
-      "title": "【雨情報】北陸など日本海側は天気下り坂 午後は雨の降り出すところも",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-05T07:02:33+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-06T03:19:10+09:00"
+  "archives_checked_at": "2026-12-06T09:14:17+09:00"
 }
