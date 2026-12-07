@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T12:58:53+09:00",
+  "checked_at": "2026-12-07T23:41:58+09:00",
   "state": "listed",
   "video": {
-    "id": "h02D7DKgDrM",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月7日(月) ／前線停滞で広く雨　西日本は12月らしくない暖かさ〈ウェザーニュースLiVEコーヒータイム・田辺真南葉／有賀哲夫〉",
+    "id": "zI12eaUWSTw",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月7日(月)23:00〜／〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-06T14:05:59+09:00"
+    "published_at": "2026-12-06T16:04:11+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
     {
-      "id": "mx6fedOjrsk",
-      "title": "【雨情報】一度止んでも油断禁物 午後からは九州北部や中四国へ雨雲拡大",
+      "id": "I9TUNgc0WLg",
+      "title": "【週間気温】季節外れの暖かさから一転 来週は寒気南下で気温低下",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-07T06:57:25+09:00"
+      "published_at": "2026-12-07T22:50:06+09:00"
     },
     {
-      "id": "nafKwGFMcMo",
-      "title": "【雨情報】西日本で激しい雷雨続く 深夜にかけて東日本も再び雨に",
+      "id": "N5c1Y59el7k",
+      "title": "【12月なのに暑さ対策!?】季節外れの暑さに要注意＆今すぐ見直したい「おうち熱中症」対策〈週刊！ぶ〜しゃのおうち防災〉",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-06T21:44:39+09:00"
+      "published_at": "2026-12-07T20:10:14+09:00"
     },
     {
-      "id": "YGRmlYWNypc",
-      "title": "【天気解説】西日本は明日7日(月)の午前中に雨が一時落ち着くも夕方以降に再び本降りへ",
+      "id": "ptAAdGsC1js",
+      "title": "【今夜〜明日の天気】雨エリアは西日本から北陸・関東へ 北海道は道央・道南・道東で雪強まる",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-06T21:00:38+09:00"
+      "published_at": "2026-12-07T19:21:48+09:00"
     },
     {
-      "id": "Y8CC5pw2qmM",
-      "title": "【週間天気】12月なのに梅雨のような長雨へ 東北〜西日本は今週後半まで曇りや雨が続く見込み",
+      "id": "K3Ygvo_LhmY",
+      "title": "【週間天気】前線停滞で1週間を通して雨や雪の降りやすい天気に",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-06T16:42:20+09:00"
+      "published_at": "2026-12-07T15:52:17+09:00"
     },
     {
-      "id": "z0bUu8QhZKE",
-      "title": "【週刊地震】アリューシャン列島でM7.4など",
+      "id": "Pgz61HCxPGg",
+      "title": "【週間気温】8日は季節外れの暖かさ 高知25℃予想",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-06T13:31:51+09:00"
+      "published_at": "2026-12-07T13:24:49+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-07T12:58:53+09:00"
+  "archives_checked_at": "2026-12-07T23:41:58+09:00"
 }
