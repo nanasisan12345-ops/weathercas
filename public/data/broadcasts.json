@@ -2511,6 +2511,15 @@
       "forecaster_name": "有賀哲夫",
       "video_id": "KuiMH2mTLVw",
       "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-07",
+      "slot_start_jst": "11:00",
+      "program": "コーヒータイム",
+      "caster_name": "田辺真南葉",
+      "forecaster_name": "有賀哲夫",
+      "video_id": "h02D7DKgDrM",
+      "reference_url": null
     }
   ]
 }

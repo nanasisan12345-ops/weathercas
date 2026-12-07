@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T07:54:58+09:00",
+  "checked_at": "2026-12-07T12:58:53+09:00",
   "state": "listed",
   "video": {
-    "id": "KuiMH2mTLVw",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月7日(月) ／前線停滞で広く雨 西日本は季節外れの暖かさ〈ウェザーニュースLiVEモーニング・魚住茉由／有賀哲夫〉",
+    "id": "h02D7DKgDrM",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月7日(月) ／前線停滞で広く雨　西日本は12月らしくない暖かさ〈ウェザーニュースLiVEコーヒータイム・田辺真南葉／有賀哲夫〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-06T01:30:58+09:00"
+    "published_at": "2026-12-06T14:05:59+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
@@ -42,5 +42,5 @@
       "published_at": "2026-12-06T13:31:51+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-07T07:54:58+09:00"
+  "archives_checked_at": "2026-12-07T12:58:53+09:00"
 }
