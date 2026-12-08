@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T12:48:08+09:00",
+  "checked_at": "2026-12-08T23:56:27+09:00",
   "state": "listed",
   "video": {
-    "id": "3VQPZyN5Al4",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月8日(火) ／西日本から関東で暖か　北海道は積雪増加に注意〈ウェザーニュースLiVEコーヒータイム・青原桃香／飯島栄一〉",
+    "id": "mG4B7i8QgGw",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月8日(火)23:00〜／〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-07T14:19:32+09:00"
+    "published_at": "2026-12-07T23:49:02+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
     {
-      "id": "bcaVhIEgZ0k",
-      "title": "【関東気温】関東は天気回復し季節外れの暖かさへ 東京は20℃予想と昨日より大幅に気温上昇",
+      "id": "yCYAMkeIALs",
+      "title": "【雨情報】関東は今夜以降に雨エリア拡大 明日も一日かけて降りやすい",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-08T08:56:52+09:00"
+      "published_at": "2026-12-08T21:34:00+09:00"
     },
     {
-      "id": "htauIyHxs7Q",
-      "title": "【東京は年間降水量を更新】関東では昼間晴れるも夜にかけて雨　気温の低下にも注意を",
+      "id": "szZ0jvbdUt8",
+      "title": "【週間気温】関東は極端な高温落ち着き10日木曜日は1月並みの寒さも",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-08T06:09:52+09:00"
+      "published_at": "2026-12-08T19:45:32+09:00"
     },
     {
-      "id": "I9TUNgc0WLg",
-      "title": "【週間気温】季節外れの暖かさから一転 来週は寒気南下で気温低下",
+      "id": "JLMOY4cQS70",
+      "title": "【気象×経済】路面凍結・雪道による人身事故は5年間で2万2250件も 経済損失は400億円超に ＜独自システム「ROI Generator」より＞",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-07T22:50:06+09:00"
+      "published_at": "2026-12-08T16:47:20+09:00"
     },
     {
-      "id": "N5c1Y59el7k",
-      "title": "【12月なのに暑さ対策!?】季節外れの暑さに要注意＆今すぐ見直したい「おうち熱中症」対策〈週刊！ぶ〜しゃのおうち防災〉",
+      "id": "hM4TMJC2AtM",
+      "title": "【気象解説】12月なのに前線が停滞する要因は？エルニーニョ現象や太平洋高気圧の影響を解説",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-07T20:10:14+09:00"
+      "published_at": "2026-12-08T16:22:33+09:00"
     },
     {
-      "id": "ptAAdGsC1js",
-      "title": "【今夜〜明日の天気】雨エリアは西日本から北陸・関東へ 北海道は道央・道南・道東で雪強まる",
+      "id": "6jthf44gxSw",
+      "title": "【週間天気予報】これまでの高温傾向から一転してこのあとは一気に冬の気温へ",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-07T19:21:48+09:00"
+      "published_at": "2026-12-08T15:12:40+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-08T12:48:08+09:00"
+  "archives_checked_at": "2026-12-08T23:56:27+09:00"
 }
