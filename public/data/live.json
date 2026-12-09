@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T23:56:27+09:00",
+  "checked_at": "2026-12-09T10:08:25+09:00",
   "state": "listed",
   "video": {
-    "id": "mG4B7i8QgGw",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月8日(火)23:00〜／〈ウェザーニュースLiVE〉",
+    "id": "uSf8IEx-voA",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月9日(水) ／東北から九州は昨日より大幅気温ダウン〈ウェザーニュースLiVEサンシャイン・岡本結子リサ／飯島栄一〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-07T23:49:02+09:00"
+    "published_at": "2026-12-08T06:44:38+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "FaQRYhKTVKM",
+      "title": "【気温差注意】全国的に昨日までの季節外れの暖かさはどこへ？　大幅に気温下がり昼間も肌寒い",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-09T09:21:33+09:00"
+    },
+    {
+      "id": "-P6_Mzi-RCg",
+      "title": "【雨・雪情報】2つの前線で広範囲に雨　北海道は真冬並みの寒気と更なる積雪",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-09T06:59:40+09:00"
+    },
     {
       "id": "yCYAMkeIALs",
       "title": "【雨情報】関東は今夜以降に雨エリア拡大 明日も一日かけて降りやすい",
@@ -28,19 +40,7 @@
       "title": "【気象×経済】路面凍結・雪道による人身事故は5年間で2万2250件も 経済損失は400億円超に ＜独自システム「ROI Generator」より＞",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-08T16:47:20+09:00"
-    },
-    {
-      "id": "hM4TMJC2AtM",
-      "title": "【気象解説】12月なのに前線が停滞する要因は？エルニーニョ現象や太平洋高気圧の影響を解説",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-08T16:22:33+09:00"
-    },
-    {
-      "id": "6jthf44gxSw",
-      "title": "【週間天気予報】これまでの高温傾向から一転してこのあとは一気に冬の気温へ",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-08T15:12:40+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-08T23:56:27+09:00"
+  "archives_checked_at": "2026-12-09T10:08:25+09:00"
 }
