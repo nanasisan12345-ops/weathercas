@@ -1,16 +1,34 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-09T10:08:25+09:00",
+  "checked_at": "2026-12-09T21:40:19+09:00",
   "state": "listed",
   "video": {
-    "id": "uSf8IEx-voA",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月9日(水) ／東北から九州は昨日より大幅気温ダウン〈ウェザーニュースLiVEサンシャイン・岡本結子リサ／飯島栄一〉",
+    "id": "j8f-UWh2HqY",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月9日(水)20:00〜 ／関東など真冬の寒さ　次第に雨の範囲拡大〈ウェザーニュースLiVEムーン・小川千奈／宇野沢達也〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-08T06:44:38+09:00"
+    "published_at": "2026-12-08T23:24:55+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "TwK7VG2f6m4",
+      "title": "【週間天気予報】週明けは再び全国で雨や雪　低気圧の発達と冬型気圧配置に注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-09T20:28:49+09:00"
+    },
+    {
+      "id": "9BCZ7IJqw84",
+      "title": "【1月並みの寒さ到来】明日の東京は最高気温9℃…関東で一番気温が上がりにくいパターンを徹底解説",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-09T19:49:59+09:00"
+    },
+    {
+      "id": "bZch48Ny4co",
+      "title": "【週間天気】週明けにかけても曇りや雨の日が続く 一時的に雨風強まるタイミングも",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-09T13:41:21+09:00"
+    },
     {
       "id": "FaQRYhKTVKM",
       "title": "【気温差注意】全国的に昨日までの季節外れの暖かさはどこへ？　大幅に気温下がり昼間も肌寒い",
@@ -22,25 +40,7 @@
       "title": "【雨・雪情報】2つの前線で広範囲に雨　北海道は真冬並みの寒気と更なる積雪",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-09T06:59:40+09:00"
-    },
-    {
-      "id": "yCYAMkeIALs",
-      "title": "【雨情報】関東は今夜以降に雨エリア拡大 明日も一日かけて降りやすい",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-08T21:34:00+09:00"
-    },
-    {
-      "id": "szZ0jvbdUt8",
-      "title": "【週間気温】関東は極端な高温落ち着き10日木曜日は1月並みの寒さも",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-08T19:45:32+09:00"
-    },
-    {
-      "id": "JLMOY4cQS70",
-      "title": "【気象×経済】路面凍結・雪道による人身事故は5年間で2万2250件も 経済損失は400億円超に ＜独自システム「ROI Generator」より＞",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-08T16:47:20+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-09T10:08:25+09:00"
+  "archives_checked_at": "2026-12-09T21:40:19+09:00"
 }
