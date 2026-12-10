@@ -2685,11 +2685,74 @@
     },
     {
       "date_jst": "2026-12-10",
+      "slot_start_jst": "05:00",
+      "program": "モーニング",
+      "caster_name": "松本真央",
+      "forecaster_name": "山口剛央",
+      "video_id": "mFN1UWIr89U",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-10&TO=2026-12-10"
+    },
+    {
+      "date_jst": "2026-12-10",
+      "slot_start_jst": "08:00",
+      "program": "サンシャイン",
+      "caster_name": "福吉貴文",
+      "forecaster_name": "山口剛央",
+      "video_id": "2aAp8KcFFRk",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-10&TO=2026-12-10"
+    },
+    {
+      "date_jst": "2026-12-10",
       "slot_start_jst": "11:00",
       "program": "コーヒータイム",
       "caster_name": "魚住茉由",
       "forecaster_name": "山口剛央",
       "video_id": "Y3RMwXi-K-Y",
+      "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-10",
+      "slot_start_jst": "14:00",
+      "program": "アフタヌーン",
+      "caster_name": "白井ゆかり",
+      "forecaster_name": "芳野達郎",
+      "video_id": "PKV1c96WRL0",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-10&TO=2026-12-10"
+    },
+    {
+      "date_jst": "2026-12-10",
+      "slot_start_jst": "17:00",
+      "program": "イブニング",
+      "caster_name": "青原桃香",
+      "forecaster_name": "芳野達郎",
+      "video_id": "IE_XlqgkmEg",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-10&TO=2026-12-10"
+    },
+    {
+      "date_jst": "2026-12-10",
+      "slot_start_jst": "19:00",
+      "program": "【ライブ】天気を味方に全力応援！「リーグワン天気予報」2026年12月10日(木)19:00〜  NTTジャパンラグビー リーグワン2026-27 出演：山岸愛梨・小林李衣奈",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "WEQvcMRPFOI",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-10&TO=2026-12-10"
+    },
+    {
+      "date_jst": "2026-12-10",
+      "slot_start_jst": "20:00",
+      "program": "ムーン",
+      "caster_name": "小林李衣奈",
+      "forecaster_name": "芳野達郎",
+      "video_id": "dq_Ng1zaW1U",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-10&TO=2026-12-10"
+    },
+    {
+      "date_jst": "2026-12-10",
+      "slot_start_jst": "23:00",
+      "program": "【ライブ】最新天気ニュース・地震情報 2026年12月10日(木)23:00〜／〈ウェザーニュースLiVE〉",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "k8cMMc8nwF8",
       "reference_url": null
     }
   ]
