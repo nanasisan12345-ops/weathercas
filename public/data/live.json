@@ -1,16 +1,34 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-09T21:40:19+09:00",
+  "checked_at": "2026-12-10T12:37:21+09:00",
   "state": "listed",
   "video": {
-    "id": "j8f-UWh2HqY",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月9日(水)20:00〜 ／関東など真冬の寒さ　次第に雨の範囲拡大〈ウェザーニュースLiVEムーン・小川千奈／宇野沢達也〉",
+    "id": "Y3RMwXi-K-Y",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月10日(木) ／関東など真冬の寒さ　次第に雨の範囲拡大〈ウェザーニュースLiVEコーヒータイム・魚住茉由／山口剛央〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-08T23:24:55+09:00"
+    "published_at": "2026-12-09T07:35:24+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "CuSGjLyeAZM",
+      "title": "【関東の天気】冷たい雨で気温上がらず　昼間は真冬並みの寒さ 万全の寒さ対策を",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-10T09:17:01+09:00"
+    },
+    {
+      "id": "mQXe7m8Qzyc",
+      "title": "【雨情報】今日10日(木)は東北〜西日本で雨エリア拡大 午後は東日本や東北南部でしっかりとした雨に",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-10T07:00:51+09:00"
+    },
+    {
+      "id": "YnUXxhqzI80",
+      "title": "【真冬の寒さ】強烈な寒気が南下し来週は全国的に気温が急降下　平野で雪の目安「マイナス6℃線」と寒気のピークを解説（2026年12月9日(水) 22:00）",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-09T23:01:56+09:00"
+    },
     {
       "id": "TwK7VG2f6m4",
       "title": "【週間天気予報】週明けは再び全国で雨や雪　低気圧の発達と冬型気圧配置に注意",
@@ -22,25 +40,7 @@
       "title": "【1月並みの寒さ到来】明日の東京は最高気温9℃…関東で一番気温が上がりにくいパターンを徹底解説",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-09T19:49:59+09:00"
-    },
-    {
-      "id": "bZch48Ny4co",
-      "title": "【週間天気】週明けにかけても曇りや雨の日が続く 一時的に雨風強まるタイミングも",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-09T13:41:21+09:00"
-    },
-    {
-      "id": "FaQRYhKTVKM",
-      "title": "【気温差注意】全国的に昨日までの季節外れの暖かさはどこへ？　大幅に気温下がり昼間も肌寒い",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-09T09:21:33+09:00"
-    },
-    {
-      "id": "-P6_Mzi-RCg",
-      "title": "【雨・雪情報】2つの前線で広範囲に雨　北海道は真冬並みの寒気と更なる積雪",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-09T06:59:40+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-09T21:40:19+09:00"
+  "archives_checked_at": "2026-12-10T12:37:21+09:00"
 }
