@@ -2754,6 +2754,15 @@
       "forecaster_name": null,
       "video_id": "k8cMMc8nwF8",
       "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-11",
+      "slot_start_jst": "17:00",
+      "program": "イブニング",
+      "caster_name": "戸北美月",
+      "forecaster_name": "本田竜也",
+      "video_id": "9oHM9qGTpWI",
+      "reference_url": null
     }
   ]
 }

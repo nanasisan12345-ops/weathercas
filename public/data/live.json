@@ -1,19 +1,37 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T03:52:41+09:00",
+  "checked_at": "2026-12-11T18:28:16+09:00",
   "state": "listed",
   "video": {
-    "id": "k8cMMc8nwF8",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月10日(木)23:00〜／〈ウェザーニュースLiVE〉",
+    "id": "9oHM9qGTpWI",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月11日(金) ／北陸から山陰地方は局地的な雨の強まりに注意　北海道は夜から雪に〈ウェザーニュースLiVEイブニング・戸北美月／本田竜也〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-09T23:21:59+09:00"
+    "published_at": "2026-12-10T15:54:35+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
     {
+      "id": "zW6ctZOoyJ0",
+      "title": "【週間天気】1月並みの寒さから一転　気温のアップダウンに注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-11T17:15:10+09:00"
+    },
+    {
+      "id": "PCAz7eurrao",
+      "title": "【週間天気予報】13日(日)〜14日(月)は南岸低気圧通過で広範囲ての雨 一部では激しい雨のおそれ",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-11T13:49:40+09:00"
+    },
+    {
+      "id": "udanI8RY4Sc",
+      "title": "【雨雪情報】太平洋側では天気回復も日本海側では雨や雪に",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-11T06:57:04+09:00"
+    },
+    {
       "id": "0dNXd7vDdcM",
-      "title": "【スーパーエルニーニョ】過去最大の強さをさらに更新　最盛期を迎える見通し",
+      "title": "【スーパーエルニーニョ】過去最大の強さをさらに更新　最盛期を迎える見通し＜早期天候情報・1か月予報・エルニーニョ監視速報＞",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-11T00:04:09+09:00"
     },
@@ -22,25 +40,7 @@
       "title": "【雨情報】週明けは広範囲で本降りの雨に",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-10T20:37:37+09:00"
-    },
-    {
-      "id": "GgDTqvRbvdg",
-      "title": "【海外天気】赤道付近でサイクロン2つ発達 珍しい発生エリア",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-10T16:51:04+09:00"
-    },
-    {
-      "id": "_82kJxwTeE0",
-      "title": "【週間天気】日曜から月曜は南岸低気圧で広く雨／来週は一時的な寒気で冷え込み強まる",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-10T14:16:58+09:00"
-    },
-    {
-      "id": "CuSGjLyeAZM",
-      "title": "【関東の天気】冷たい雨で気温上がらず　昼間は真冬並みの寒さ 万全の寒さ対策を",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-10T09:17:01+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-11T03:52:41+09:00"
+  "archives_checked_at": "2026-12-11T18:28:16+09:00"
 }
