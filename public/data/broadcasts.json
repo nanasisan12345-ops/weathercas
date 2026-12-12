@@ -2820,11 +2820,65 @@
     },
     {
       "date_jst": "2026-12-12",
+      "slot_start_jst": "05:00",
+      "program": "モーニング",
+      "caster_name": "松本真央",
+      "forecaster_name": "山口剛央",
+      "video_id": "fyff6IkCyRA",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-12&TO=2026-12-12"
+    },
+    {
+      "date_jst": "2026-12-12",
+      "slot_start_jst": "08:00",
+      "program": "サンシャイン",
+      "caster_name": "青原桃香",
+      "forecaster_name": "山口剛央",
+      "video_id": "Y0aLcDr7Mlk",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-12&TO=2026-12-12"
+    },
+    {
+      "date_jst": "2026-12-12",
       "slot_start_jst": "11:00",
       "program": "コーヒータイム",
       "caster_name": "山岸愛梨",
       "forecaster_name": "山口剛央",
       "video_id": "ofJS3tli2R4",
+      "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-12",
+      "slot_start_jst": "14:00",
+      "program": "アフタヌーン",
+      "caster_name": "小林李衣奈",
+      "forecaster_name": "芳野達郎",
+      "video_id": "TDoFP8HP0b4",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-12&TO=2026-12-12"
+    },
+    {
+      "date_jst": "2026-12-12",
+      "slot_start_jst": "17:00",
+      "program": "イブニング",
+      "caster_name": "戸北美月",
+      "forecaster_name": "芳野達郎",
+      "video_id": "ApvX8yS16XE",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-12&TO=2026-12-12"
+    },
+    {
+      "date_jst": "2026-12-12",
+      "slot_start_jst": "20:00",
+      "program": "ムーン",
+      "caster_name": "小川千奈",
+      "forecaster_name": "芳野達郎",
+      "video_id": "uWSOw6mG_C0",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-12&TO=2026-12-12"
+    },
+    {
+      "date_jst": "2026-12-12",
+      "slot_start_jst": "23:00",
+      "program": "【ライブ】最新天気ニュース・地震情報 2026年12月12日(土)23:00〜／西から天気は下り坂　関東も夜は雨に〈ウェザーニュースLiVE〉",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "0OzcUhaxe2A",
       "reference_url": null
     }
   ]

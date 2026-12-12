@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-12T11:42:20+09:00",
+  "checked_at": "2026-12-13T02:21:01+09:00",
   "state": "listed",
   "video": {
-    "id": "ofJS3tli2R4",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月12日(土) ／北陸から東北南部は傘の出番　西日本太平洋側は貴重な日差し〈ウェザーニュースLiVEコーヒータイム・山岸愛梨／山口剛央〉",
+    "id": "0OzcUhaxe2A",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月12日(土)23:00〜／西から天気は下り坂　関東も夜は雨に〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-11T05:17:41+09:00"
+    "published_at": "2026-12-11T23:44:39+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
     {
+      "id": "xHmTgVvaGhA",
+      "title": "【1か月予報】年末年始の天気はどうなる？　短期的な大雪リスクに注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-12T22:53:59+09:00"
+    },
+    {
+      "id": "QfVAcBdH3Oo",
+      "title": "【雨情報】西から天気下り坂　九州南部は激しい雨の可能性／関東の雨の降り出すタイミングは？",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-12T21:22:26+09:00"
+    },
+    {
+      "id": "6YrdguoMEQQ",
+      "title": "【週間気温】週明けは冬の寒さも週後半に急上昇　各地で激しい寒暖差に要注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-12T19:55:44+09:00"
+    },
+    {
+      "id": "eQMAsz34LeA",
+      "title": "【週間天気】週明け14日(月)は南岸低気圧で広範囲の雨 東北内陸部は積雪に注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-12T13:02:43+09:00"
+    },
+    {
       "id": "wZSk45lsBiE",
       "title": "【雨情報】東北から北陸～山陰は傘の出番 お出かけは雨具の用意を",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-12T06:50:27+09:00"
-    },
-    {
-      "id": "QJwC9XeZ_do",
-      "title": "【インフルエンザ患者数】７週連続で増加が続き　今シーズン最多を更新",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-11T23:22:32+09:00"
-    },
-    {
-      "id": "Qdr8CfEBsc4",
-      "title": "【地震情報】北海道 浦河沖でM5.0の地震　北海道と青森県で最大震度4を観測",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-11T22:42:03+09:00"
-    },
-    {
-      "id": "TFe2TFqV-GE",
-      "title": "【雨情報】日曜日は西から雨エリア拡大 週明けは再び広域の雨に",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-11T21:31:38+09:00"
-    },
-    {
-      "id": "-0dqa2UdV9Y",
-      "title": "あすの関東は傘が必要？　予測シミレーションを比較",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-11T20:01:40+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-12T11:42:20+09:00"
+  "archives_checked_at": "2026-12-13T02:21:01+09:00"
 }
