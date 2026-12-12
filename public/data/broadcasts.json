@@ -2757,11 +2757,74 @@
     },
     {
       "date_jst": "2026-12-11",
+      "slot_start_jst": "05:00",
+      "program": "モーニング",
+      "caster_name": "松本真央",
+      "forecaster_name": "山口剛央",
+      "video_id": "1RYo3LVYHog",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-11&TO=2026-12-11"
+    },
+    {
+      "date_jst": "2026-12-11",
+      "slot_start_jst": "08:00",
+      "program": "サンシャイン",
+      "caster_name": "岡本結子リサ",
+      "forecaster_name": "山口剛央",
+      "video_id": "pTEM1DBKYJY",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-11&TO=2026-12-11"
+    },
+    {
+      "date_jst": "2026-12-11",
+      "slot_start_jst": "11:00",
+      "program": "コーヒータイム",
+      "caster_name": "駒木結衣",
+      "forecaster_name": "山口剛央",
+      "video_id": "vVz0uf69Ahk",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-11&TO=2026-12-11"
+    },
+    {
+      "date_jst": "2026-12-11",
+      "slot_start_jst": "14:00",
+      "program": "アフタヌーン",
+      "caster_name": "江川清音",
+      "forecaster_name": "本田竜也",
+      "video_id": "7wMWOxg23Ic",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-11&TO=2026-12-11"
+    },
+    {
+      "date_jst": "2026-12-11",
       "slot_start_jst": "17:00",
       "program": "イブニング",
       "caster_name": "戸北美月",
       "forecaster_name": "本田竜也",
       "video_id": "9oHM9qGTpWI",
+      "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-11",
+      "slot_start_jst": "20:00",
+      "program": "ムーン",
+      "caster_name": "小川千奈",
+      "forecaster_name": "本田竜也",
+      "video_id": "0Adgda5CumI",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-11&TO=2026-12-11"
+    },
+    {
+      "date_jst": "2026-12-11",
+      "slot_start_jst": null,
+      "program": "【気候変動番組】気象予報士が世界の気候会議に行ったら…/トルコ・COP31で見つけた意外な光景",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "HIw7WeAfick",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-11&TO=2026-12-11"
+    },
+    {
+      "date_jst": "2026-12-12",
+      "slot_start_jst": "11:00",
+      "program": "コーヒータイム",
+      "caster_name": "山岸愛梨",
+      "forecaster_name": "山口剛央",
+      "video_id": "ofJS3tli2R4",
       "reference_url": null
     }
   ]

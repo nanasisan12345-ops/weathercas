@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T18:28:16+09:00",
+  "checked_at": "2026-12-12T11:42:20+09:00",
   "state": "listed",
   "video": {
-    "id": "9oHM9qGTpWI",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月11日(金) ／北陸から山陰地方は局地的な雨の強まりに注意　北海道は夜から雪に〈ウェザーニュースLiVEイブニング・戸北美月／本田竜也〉",
+    "id": "ofJS3tli2R4",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月12日(土) ／北陸から東北南部は傘の出番　西日本太平洋側は貴重な日差し〈ウェザーニュースLiVEコーヒータイム・山岸愛梨／山口剛央〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-10T15:54:35+09:00"
+    "published_at": "2026-12-11T05:17:41+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
     {
-      "id": "zW6ctZOoyJ0",
-      "title": "【週間天気】1月並みの寒さから一転　気温のアップダウンに注意",
+      "id": "wZSk45lsBiE",
+      "title": "【雨情報】東北から北陸～山陰は傘の出番 お出かけは雨具の用意を",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-11T17:15:10+09:00"
+      "published_at": "2026-12-12T06:50:27+09:00"
     },
     {
-      "id": "PCAz7eurrao",
-      "title": "【週間天気予報】13日(日)〜14日(月)は南岸低気圧通過で広範囲ての雨 一部では激しい雨のおそれ",
+      "id": "QJwC9XeZ_do",
+      "title": "【インフルエンザ患者数】７週連続で増加が続き　今シーズン最多を更新",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-11T13:49:40+09:00"
+      "published_at": "2026-12-11T23:22:32+09:00"
     },
     {
-      "id": "udanI8RY4Sc",
-      "title": "【雨雪情報】太平洋側では天気回復も日本海側では雨や雪に",
+      "id": "Qdr8CfEBsc4",
+      "title": "【地震情報】北海道 浦河沖でM5.0の地震　北海道と青森県で最大震度4を観測",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-11T06:57:04+09:00"
+      "published_at": "2026-12-11T22:42:03+09:00"
     },
     {
-      "id": "0dNXd7vDdcM",
-      "title": "【スーパーエルニーニョ】過去最大の強さをさらに更新　最盛期を迎える見通し＜早期天候情報・1か月予報・エルニーニョ監視速報＞",
+      "id": "TFe2TFqV-GE",
+      "title": "【雨情報】日曜日は西から雨エリア拡大 週明けは再び広域の雨に",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-11T00:04:09+09:00"
+      "published_at": "2026-12-11T21:31:38+09:00"
     },
     {
-      "id": "qmXdmX0fSoQ",
-      "title": "【雨情報】週明けは広範囲で本降りの雨に",
+      "id": "-0dqa2UdV9Y",
+      "title": "あすの関東は傘が必要？　予測シミレーションを比較",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-10T20:37:37+09:00"
+      "published_at": "2026-12-11T20:01:40+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-11T18:28:16+09:00"
+  "archives_checked_at": "2026-12-12T11:42:20+09:00"
 }
