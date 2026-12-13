@@ -2883,11 +2883,74 @@
     },
     {
       "date_jst": "2026-12-13",
+      "slot_start_jst": "05:00",
+      "program": "モーニング",
+      "caster_name": "魚住茉由",
+      "forecaster_name": "山口剛央",
+      "video_id": "7uCoi9JeGi0",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-13&TO=2026-12-13"
+    },
+    {
+      "date_jst": "2026-12-13",
+      "slot_start_jst": "08:00",
+      "program": "サンシャイン",
+      "caster_name": "田辺真南葉",
+      "forecaster_name": "山口剛央",
+      "video_id": "bNsAMc4aR1I",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-13&TO=2026-12-13"
+    },
+    {
+      "date_jst": "2026-12-13",
+      "slot_start_jst": "11:00",
+      "program": "コーヒータイム",
+      "caster_name": "松本真央",
+      "forecaster_name": "山口剛央",
+      "video_id": "U1iB7eivUlQ",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-13&TO=2026-12-13"
+    },
+    {
+      "date_jst": "2026-12-13",
       "slot_start_jst": "14:00",
       "program": "アフタヌーン",
       "caster_name": "青原桃香",
       "forecaster_name": "芳野達郎",
       "video_id": "ak-KyoMPK7E",
+      "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-13",
+      "slot_start_jst": "17:00",
+      "program": "イブニング",
+      "caster_name": "山岸愛梨",
+      "forecaster_name": "芳野達郎",
+      "video_id": "tI5CF1Kh_6w",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-13&TO=2026-12-13"
+    },
+    {
+      "date_jst": "2026-12-13",
+      "slot_start_jst": "20:00",
+      "program": "ムーン",
+      "caster_name": "小川千奈",
+      "forecaster_name": "芳野達郎",
+      "video_id": "NxwUqBvgkyA",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-13&TO=2026-12-13"
+    },
+    {
+      "date_jst": "2026-12-13",
+      "slot_start_jst": null,
+      "program": "【週刊地震】苫小牧沖で3年ぶりの震度4 海外はM6以上なし",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "fbEjpsMMTaU",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-13&TO=2026-12-13"
+    },
+    {
+      "date_jst": "2026-12-14",
+      "slot_start_jst": "05:00",
+      "program": "モーニング",
+      "caster_name": "魚住茉由",
+      "forecaster_name": "有賀哲夫",
+      "video_id": "FdU9zTEKGBc",
       "reference_url": null
     }
   ]
