@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-13T02:21:01+09:00",
+  "checked_at": "2026-12-13T15:55:26+09:00",
   "state": "listed",
   "video": {
-    "id": "0OzcUhaxe2A",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月12日(土)23:00〜／西から天気は下り坂　関東も夜は雨に〈ウェザーニュースLiVE〉",
+    "id": "ak-KyoMPK7E",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月13日(日)／西から天気下り坂　関東も午後は次第に雨が降りやすい空に〈ウェザーニュースLiVEアフタヌーン・青原桃香／芳野達郎〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-11T23:44:39+09:00"
+    "published_at": "2026-12-12T09:21:44+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
     {
+      "id": "fbEjpsMMTaU",
+      "title": "【週刊地震】苫小牧沖で3年ぶりの震度4 海外はM6以上なし",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-13T13:51:58+09:00"
+    },
+    {
+      "id": "hWe39R0m7TE",
+      "title": "【明日は南岸低気圧が通過】関東以西は雨、東北内陸は湿った雪に注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-13T13:38:26+09:00"
+    },
+    {
+      "id": "wyyVJTz_PSE",
+      "title": "【関東の天気】12月13日(日)はゆっくり下り坂 夕方から雨の範囲拡大し最高気温11℃前後",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-13T09:19:33+09:00"
+    },
+    {
+      "id": "zL_t06yxh64",
+      "title": "【雨情報】西日本は段々と雨の範囲拡大 九州南部は夕方前後から激しい雨のおそれ",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-13T07:10:08+09:00"
+    },
+    {
       "id": "xHmTgVvaGhA",
       "title": "【1か月予報】年末年始の天気はどうなる？　短期的な大雪リスクに注意",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-12T22:53:59+09:00"
-    },
-    {
-      "id": "QfVAcBdH3Oo",
-      "title": "【雨情報】西から天気下り坂　九州南部は激しい雨の可能性／関東の雨の降り出すタイミングは？",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-12T21:22:26+09:00"
-    },
-    {
-      "id": "6YrdguoMEQQ",
-      "title": "【週間気温】週明けは冬の寒さも週後半に急上昇　各地で激しい寒暖差に要注意",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-12T19:55:44+09:00"
-    },
-    {
-      "id": "eQMAsz34LeA",
-      "title": "【週間天気】週明け14日(月)は南岸低気圧で広範囲の雨 東北内陸部は積雪に注意",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-12T13:02:43+09:00"
-    },
-    {
-      "id": "wZSk45lsBiE",
-      "title": "【雨情報】東北から北陸～山陰は傘の出番 お出かけは雨具の用意を",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-12T06:50:27+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-13T02:21:01+09:00"
+  "archives_checked_at": "2026-12-13T15:55:26+09:00"
 }
