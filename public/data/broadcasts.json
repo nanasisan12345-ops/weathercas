@@ -2952,6 +2952,15 @@
       "forecaster_name": "有賀哲夫",
       "video_id": "FdU9zTEKGBc",
       "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-14",
+      "slot_start_jst": "17:00",
+      "program": "イブニング",
+      "caster_name": "駒木結衣",
+      "forecaster_name": "芳野達郎",
+      "video_id": "5Wi03Q3F1dw",
+      "reference_url": null
     }
   ]
 }

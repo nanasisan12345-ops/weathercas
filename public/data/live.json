@@ -1,16 +1,34 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-14T07:33:59+09:00",
+  "checked_at": "2026-12-14T19:12:08+09:00",
   "state": "listed",
   "video": {
-    "id": "FdU9zTEKGBc",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月14日(月) ／広範囲で雨 関東は通勤・通学時間帯に雨のピーク〈ウェザーニュースLiVEモーニング・魚住茉由／有賀哲夫〉",
+    "id": "5Wi03Q3F1dw",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月14日(月) ／関東は夕方以降は再び雨の所も ふたご座流星群の活動が極大に〈ウェザーニュースLiVEイブニング・駒木結衣／芳野達郎〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-13T01:55:12+09:00"
+    "published_at": "2026-12-13T19:20:24+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "hC6HBoR78FY",
+      "title": "関東は冬本番の寒さが続く この寒さはいつまで？",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-14T18:35:41+09:00"
+    },
+    {
+      "id": "NrKWiFy4oTU",
+      "title": "【週間気温】今週は気温変化大　週前半の冬の寒さから週後半は気温上昇　その後は再び寒さ戻る",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-14T14:13:45+09:00"
+    },
+    {
+      "id": "7_DeL-MTC9M",
+      "title": "【最新雨雪情報】徐々に冬型へ移行 太平洋側の雪は雨へ 日本海側は今夜にかけて雪強まり東北も雨から雪に",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-14T09:17:43+09:00"
+    },
     {
       "id": "OrILplE-LwA",
       "title": "【雨情報】関東は通勤・通学時間帯に雨のピーク 沿岸部は強風にも注意",
@@ -22,25 +40,7 @@
       "title": "【三大流星群】ふたご座流星群の活動がピークに　気になる天気は？",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-13T22:41:27+09:00"
-    },
-    {
-      "id": "WEzHzYqoZiU",
-      "title": "【低気圧接近】関東は朝の通勤時間帯に本降りの雨に注意／今夜は九州南部で激しい雨のおそれ〈予報士解説〉",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-13T19:13:38+09:00"
-    },
-    {
-      "id": "dUzAOa20O-I",
-      "title": "【週間気温予報】関東は昼間も冬の寒さ継続へ 札幌は＋5℃超えで雪解け・凍結に要注意",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-13T15:54:53+09:00"
-    },
-    {
-      "id": "fbEjpsMMTaU",
-      "title": "【週刊地震】苫小牧沖で3年ぶりの震度4 海外はM6以上なし",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-13T13:51:58+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-14T07:33:59+09:00"
+  "archives_checked_at": "2026-12-14T19:12:08+09:00"
 }
