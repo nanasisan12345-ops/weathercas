@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-14T19:12:08+09:00",
+  "checked_at": "2026-12-15T16:37:59+09:00",
   "state": "listed",
   "video": {
-    "id": "5Wi03Q3F1dw",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月14日(月) ／関東は夕方以降は再び雨の所も ふたご座流星群の活動が極大に〈ウェザーニュースLiVEイブニング・駒木結衣／芳野達郎〉",
+    "id": "eKN-Bwqm8mQ",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月15日(火)／関東晴れ間があっても気温上がらず　明日九州は夜から雨〈ウェザーニュースLiVEアフタヌーン・駒木結衣／宇野沢達也〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-13T19:20:24+09:00"
+    "published_at": "2026-12-14T09:14:50+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
     {
-      "id": "hC6HBoR78FY",
-      "title": "関東は冬本番の寒さが続く この寒さはいつまで？",
+      "id": "Yvl_yTZnrf0",
+      "title": "【週間天気】この先天気は周期変化　広範囲での雨はいつ？何回ある？",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-14T18:35:41+09:00"
+      "published_at": "2026-12-15T16:34:16+09:00"
     },
     {
-      "id": "NrKWiFy4oTU",
-      "title": "【週間気温】今週は気温変化大　週前半の冬の寒さから週後半は気温上昇　その後は再び寒さ戻る",
+      "id": "yJnF7KLPAiw",
+      "title": "【週間気温】この先1週間は気温変化が大きい　週末は気温低く真冬の寒さに",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-14T14:13:45+09:00"
+      "published_at": "2026-12-15T13:55:42+09:00"
     },
     {
-      "id": "7_DeL-MTC9M",
-      "title": "【最新雨雪情報】徐々に冬型へ移行 太平洋側の雪は雨へ 日本海側は今夜にかけて雪強まり東北も雨から雪に",
+      "id": "N4GVtJWQBhg",
+      "title": "【厳しい冷え込み】北海道陸別で−25.4℃観測 今シーズン全国最低気温を更新",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-14T09:17:43+09:00"
+      "published_at": "2026-12-15T09:21:21+09:00"
     },
     {
-      "id": "OrILplE-LwA",
-      "title": "【雨情報】関東は通勤・通学時間帯に雨のピーク 沿岸部は強風にも注意",
+      "id": "W0UdRNXTtdU",
+      "title": "【天気】関東は昼間も冬の体感 日中も10℃に届かず全国的に寒い1日",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-14T06:56:11+09:00"
+      "published_at": "2026-12-15T06:50:25+09:00"
     },
     {
-      "id": "pcsQ90fdFTk",
-      "title": "【三大流星群】ふたご座流星群の活動がピークに　気になる天気は？",
+      "id": "n_lB9MGz7E4",
+      "title": "【2026年】今年の漢字は「嵐」　天気を表す漢字は？",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-13T22:41:27+09:00"
+      "published_at": "2026-12-14T22:24:45+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-14T19:12:08+09:00"
+  "archives_checked_at": "2026-12-15T16:37:59+09:00"
 }
