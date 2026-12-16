@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T12:09:02+09:00",
+  "checked_at": "2026-12-16T23:13:10+09:00",
   "state": "listed",
   "video": {
-    "id": "8XoJuwZMKPA",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月16日(水) ／西日本は天気下り坂 雨が降り出す関東は南部ほど雲多く寒い〈ウェザーニュースLiVEコーヒータイム・岡本結子リサ／飯島栄一",
+    "id": "S2A7di3V6Pk",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月16日(水)23:00〜／全国的に天気崩れる 九州から関東は強雨に注意〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-15T23:44:41+09:00"
+    "published_at": "2026-12-15T21:20:53+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
     {
+      "id": "pxScFzRDHsI",
+      "title": "【週間気温】この先は関東では寒暖差大 20日は全国的に冷えこみ",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-16T21:27:48+09:00"
+    },
+    {
+      "id": "zxWGZrR-Wos",
+      "title": "【関東で雪?】南岸低気圧で東京23区も雪の可能性　午後にかけて雨から雪へ変化か",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-16T20:08:45+09:00"
+    },
+    {
+      "id": "4rWR4Sp1mbE",
+      "title": "【気象解説】明日17日(木)は西から東へ雨エリア拡大　低気圧発達で北陸は風も強まる見込み",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-16T19:34:47+09:00"
+    },
+    {
+      "id": "c7rjweyNJjA",
+      "title": "【週間天気予報】日曜は東京都心でも雪の可能性　金曜の暖かさから一転して真冬の寒さへ／マニアックな4つのポイント",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-16T14:47:35+09:00"
+    },
+    {
       "id": "rwbsCGG5pPo",
       "title": "【天気下り坂の前兆？】富士山山頂に二重の笠雲が出現　なぜできる？発生メカニズムと明日にかけての雨の広がりは",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-16T09:08:56+09:00"
-    },
-    {
-      "id": "FISCO3Dh-HI",
-      "title": "【天気】低気圧接近で西日本の天気は下り坂 九州は本降りの雨へ",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-16T06:59:24+09:00"
-    },
-    {
-      "id": "Yx0wXgPnqQM",
-      "title": "【海外地震】中国北西部・甘粛省でM5.4の地震　現地は氷点下の厳しい寒さ",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-15T23:04:45+09:00"
-    },
-    {
-      "id": "6x57UWno1Jk",
-      "title": "【週末の天気】週末に南岸低気圧が接近　関東の天気は？雪の可能性は？",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-15T22:12:08+09:00"
-    },
-    {
-      "id": "MbLeMbvYHkg",
-      "title": "【週末の気温】18日(金)は関東で季節外れの暖かさに！東京では17℃予想",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-15T20:18:32+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-16T12:09:02+09:00"
+  "archives_checked_at": "2026-12-16T23:13:10+09:00"
 }
