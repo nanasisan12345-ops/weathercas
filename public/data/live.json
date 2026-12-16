@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T23:13:10+09:00",
+  "checked_at": "2026-12-17T07:13:52+09:00",
   "state": "listed",
   "video": {
-    "id": "S2A7di3V6Pk",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月16日(水)23:00〜／全国的に天気崩れる 九州から関東は強雨に注意〈ウェザーニュースLiVE〉",
+    "id": "jtj_nXOPLmM",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月17日(木) ／九州から関東は強雨に注意／20日(日)は関東平野で雪の可能性〈ウェザーニュースLiVEモーニング・福吉貴文／山口剛央〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-15T21:20:53+09:00"
+    "published_at": "2026-12-16T01:18:56+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "5uR3GVU8ous",
+      "title": "【南岸低気圧】雨と雪の境界線　関東で降るものを変える3つの進路パターン",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-16T23:36:18+09:00"
+    },
     {
       "id": "pxScFzRDHsI",
       "title": "【週間気温】この先は関東では寒暖差大 20日は全国的に冷えこみ",
@@ -34,13 +40,7 @@
       "title": "【週間天気予報】日曜は東京都心でも雪の可能性　金曜の暖かさから一転して真冬の寒さへ／マニアックな4つのポイント",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-16T14:47:35+09:00"
-    },
-    {
-      "id": "rwbsCGG5pPo",
-      "title": "【天気下り坂の前兆？】富士山山頂に二重の笠雲が出現　なぜできる？発生メカニズムと明日にかけての雨の広がりは",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-16T09:08:56+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-16T23:13:10+09:00"
+  "archives_checked_at": "2026-12-17T07:13:52+09:00"
 }

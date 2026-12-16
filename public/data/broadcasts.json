@@ -3081,6 +3081,51 @@
     },
     {
       "date_jst": "2026-12-16",
+      "slot_start_jst": "05:00",
+      "program": "モーニング",
+      "caster_name": "福吉貴文",
+      "forecaster_name": "飯島栄一",
+      "video_id": "t7V_1cCKqnQ",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-16&TO=2026-12-16"
+    },
+    {
+      "date_jst": "2026-12-16",
+      "slot_start_jst": "08:00",
+      "program": "サンシャイン",
+      "caster_name": "松本真央",
+      "forecaster_name": "飯島栄一",
+      "video_id": "PFXrXOpgpsA",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-16&TO=2026-12-16"
+    },
+    {
+      "date_jst": "2026-12-16",
+      "slot_start_jst": "14:00",
+      "program": "アフタヌーン",
+      "caster_name": "駒木結衣",
+      "forecaster_name": "宇野沢達也",
+      "video_id": "ySPcPVeojs0",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-16&TO=2026-12-16"
+    },
+    {
+      "date_jst": "2026-12-16",
+      "slot_start_jst": "17:00",
+      "program": "イブニング",
+      "caster_name": "小林李衣奈",
+      "forecaster_name": "宇野沢達也",
+      "video_id": "HX5lorvPBhQ",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-16&TO=2026-12-16"
+    },
+    {
+      "date_jst": "2026-12-16",
+      "slot_start_jst": "20:00",
+      "program": "ムーン",
+      "caster_name": "小川千奈",
+      "forecaster_name": "宇野沢達也",
+      "video_id": "OQWF1wSjVFU",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-16&TO=2026-12-16"
+    },
+    {
+      "date_jst": "2026-12-16",
       "slot_start_jst": "23:00",
       "program": "【ライブ】最新天気ニュース・地震情報 2026年12月16日(水)23:00〜／全国的に天気崩れる 九州から関東は強雨に注意〈ウェザーニュースLiVE〉",
       "caster_name": null,
@@ -3095,6 +3140,15 @@
       "caster_name": null,
       "forecaster_name": null,
       "video_id": "8XoJuwZMKPA",
+      "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-17",
+      "slot_start_jst": "05:00",
+      "program": "モーニング",
+      "caster_name": "福吉貴文",
+      "forecaster_name": "山口剛央",
+      "video_id": "jtj_nXOPLmM",
       "reference_url": null
     }
   ]
