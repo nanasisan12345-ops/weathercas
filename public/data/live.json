@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T16:37:59+09:00",
+  "checked_at": "2026-12-16T12:09:02+09:00",
   "state": "listed",
   "video": {
-    "id": "eKN-Bwqm8mQ",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月15日(火)／関東晴れ間があっても気温上がらず　明日九州は夜から雨〈ウェザーニュースLiVEアフタヌーン・駒木結衣／宇野沢達也〉",
+    "id": "8XoJuwZMKPA",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月16日(水) ／西日本は天気下り坂 雨が降り出す関東は南部ほど雲多く寒い〈ウェザーニュースLiVEコーヒータイム・岡本結子リサ／飯島栄一",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-14T09:14:50+09:00"
+    "published_at": "2026-12-15T23:44:41+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
     {
-      "id": "Yvl_yTZnrf0",
-      "title": "【週間天気】この先天気は周期変化　広範囲での雨はいつ？何回ある？",
+      "id": "rwbsCGG5pPo",
+      "title": "【天気下り坂の前兆？】富士山山頂に二重の笠雲が出現　なぜできる？発生メカニズムと明日にかけての雨の広がりは",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-15T16:34:16+09:00"
+      "published_at": "2026-12-16T09:08:56+09:00"
     },
     {
-      "id": "yJnF7KLPAiw",
-      "title": "【週間気温】この先1週間は気温変化が大きい　週末は気温低く真冬の寒さに",
+      "id": "FISCO3Dh-HI",
+      "title": "【天気】低気圧接近で西日本の天気は下り坂 九州は本降りの雨へ",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-15T13:55:42+09:00"
+      "published_at": "2026-12-16T06:59:24+09:00"
     },
     {
-      "id": "N4GVtJWQBhg",
-      "title": "【厳しい冷え込み】北海道陸別で−25.4℃観測 今シーズン全国最低気温を更新",
+      "id": "Yx0wXgPnqQM",
+      "title": "【海外地震】中国北西部・甘粛省でM5.4の地震　現地は氷点下の厳しい寒さ",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-15T09:21:21+09:00"
+      "published_at": "2026-12-15T23:04:45+09:00"
     },
     {
-      "id": "W0UdRNXTtdU",
-      "title": "【天気】関東は昼間も冬の体感 日中も10℃に届かず全国的に寒い1日",
+      "id": "6x57UWno1Jk",
+      "title": "【週末の天気】週末に南岸低気圧が接近　関東の天気は？雪の可能性は？",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-15T06:50:25+09:00"
+      "published_at": "2026-12-15T22:12:08+09:00"
     },
     {
-      "id": "n_lB9MGz7E4",
-      "title": "【2026年】今年の漢字は「嵐」　天気を表す漢字は？",
+      "id": "MbLeMbvYHkg",
+      "title": "【週末の気温】18日(金)は関東で季節外れの暖かさに！東京では17℃予想",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-14T22:24:45+09:00"
+      "published_at": "2026-12-15T20:18:32+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-15T16:37:59+09:00"
+  "archives_checked_at": "2026-12-16T12:09:02+09:00"
 }
