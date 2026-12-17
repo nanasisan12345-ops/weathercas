@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T17:44:57+09:00",
+  "checked_at": "2026-12-18T00:24:47+09:00",
   "state": "listed",
   "video": {
-    "id": "brCdEkINKko",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月17日(木) ／北海道内陸中心に湿った雪に注意〈ウェザーニュースLiVEイブニング・小川千奈／本田竜也〉",
+    "id": "QyP0Kt4nXtw",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月17日(木)23:00〜／関東は晴れて気温上昇　北日本は雪や雨〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-16T15:21:48+09:00"
+    "published_at": "2026-12-16T23:16:16+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "7T9uNpiPCn0",
+      "title": "【南岸低気圧 予測】関東の雪　AIモデルと物理モデルで見解に違い",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-17T23:30:26+09:00"
+    },
+    {
+      "id": "eEVrPm43KJI",
+      "title": "【関東の雪】気象モデルによる予測の違い　各国シミュレーションを徹底比較",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-17T20:29:11+09:00"
+    },
     {
       "id": "bSVsF_11Tuc",
       "title": "【低気圧が急発達】あす北日本で暴風・猛吹雪のおそれ",
@@ -28,19 +40,7 @@
       "title": "【北海道】天気下り坂 内陸部で5〜10cmの積雪予想　今夜以降湿った雪による路面状況悪化に注意",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-17T10:20:09+09:00"
-    },
-    {
-      "id": "P6j5ftjvrTE",
-      "title": "【雨情報】西・東日本の太平洋側中心に強い雨に注意 沿岸部は強風も",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-17T07:18:22+09:00"
-    },
-    {
-      "id": "5uR3GVU8ous",
-      "title": "【南岸低気圧】雨と雪の境界線　関東で降るものを変える3つの進路パターン",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-16T23:36:18+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-17T17:44:57+09:00"
+  "archives_checked_at": "2026-12-18T00:24:47+09:00"
 }
