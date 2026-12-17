@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T00:24:47+09:00",
+  "checked_at": "2026-12-18T04:52:16+09:00",
   "state": "listed",
   "video": {
-    "id": "QyP0Kt4nXtw",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月17日(木)23:00〜／関東は晴れて気温上昇　北日本は雪や雨〈ウェザーニュースLiVE〉",
+    "id": "etR7B0J4Knk",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月18日(金) ／関東は晴れて気温上昇 北日本は雪や雨〈ウェザーニュースLiVEモーニング・松本真央／有賀哲夫〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-16T23:16:16+09:00"
+    "published_at": "2026-12-17T01:11:10+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
@@ -42,5 +42,5 @@
       "published_at": "2026-12-17T10:20:09+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-18T00:24:47+09:00"
+  "archives_checked_at": "2026-12-18T04:52:16+09:00"
 }
