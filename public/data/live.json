@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T04:52:16+09:00",
+  "checked_at": "2026-12-18T08:09:32+09:00",
   "state": "listed",
   "video": {
-    "id": "etR7B0J4Knk",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月18日(金) ／関東は晴れて気温上昇 北日本は雪や雨〈ウェザーニュースLiVEモーニング・松本真央／有賀哲夫〉",
+    "id": "KQBVfbzXE5k",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月18日(金) ／関東は晴れて気温上昇 北日本は暴風に加えて雪や雨〈ウェザーニュースLiVEサンシャイン・岡本結子リサ／有賀哲夫〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-17T01:11:10+09:00"
+    "published_at": "2026-12-17T03:43:26+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "TRJFCCE-now",
+      "title": "【雨雪情報】北日本は雪や雨　強風による横殴りの雨や吹雪に注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-18T06:57:24+09:00"
+    },
     {
       "id": "7T9uNpiPCn0",
       "title": "【南岸低気圧 予測】関東の雪　AIモデルと物理モデルで見解に違い",
@@ -34,13 +40,7 @@
       "title": "【現在の最新見解は】20日は関東平野部でも雪の可能性",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-17T13:18:47+09:00"
-    },
-    {
-      "id": "mh5JXLlC2Yk",
-      "title": "【北海道】天気下り坂 内陸部で5〜10cmの積雪予想　今夜以降湿った雪による路面状況悪化に注意",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-17T10:20:09+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-18T04:52:16+09:00"
+  "archives_checked_at": "2026-12-18T08:09:32+09:00"
 }
