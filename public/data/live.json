@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T11:30:22+09:00",
+  "checked_at": "2026-12-17T17:44:57+09:00",
   "state": "listed",
   "video": {
-    "id": "TSdRS4ScLpA",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月17日(木) ／九州から関東は強雨に注意〈ウェザーニュースLiVEコーヒータイム・青原桃香／山口剛央〉",
+    "id": "brCdEkINKko",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月17日(木) ／北海道内陸中心に湿った雪に注意〈ウェザーニュースLiVEイブニング・小川千奈／本田竜也〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-16T06:05:18+09:00"
+    "published_at": "2026-12-16T15:21:48+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "bSVsF_11Tuc",
+      "title": "【低気圧が急発達】あす北日本で暴風・猛吹雪のおそれ",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-17T16:34:57+09:00"
+    },
+    {
+      "id": "AUaRywGxNa8",
+      "title": "【現在の最新見解は】20日は関東平野部でも雪の可能性",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-17T13:18:47+09:00"
+    },
     {
       "id": "mh5JXLlC2Yk",
       "title": "【北海道】天気下り坂 内陸部で5〜10cmの積雪予想　今夜以降湿った雪による路面状況悪化に注意",
@@ -28,19 +40,7 @@
       "title": "【南岸低気圧】雨と雪の境界線　関東で降るものを変える3つの進路パターン",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-16T23:36:18+09:00"
-    },
-    {
-      "id": "pxScFzRDHsI",
-      "title": "【週間気温】この先は関東では寒暖差大 20日は全国的に冷えこみ",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-16T21:27:48+09:00"
-    },
-    {
-      "id": "zxWGZrR-Wos",
-      "title": "【関東で雪】南岸低気圧で東京23区も雪の可能性　午後にかけて雨から雪へ変化か",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-16T20:08:45+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-17T11:30:22+09:00"
+  "archives_checked_at": "2026-12-17T17:44:57+09:00"
 }
