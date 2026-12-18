@@ -2860,7 +2860,7 @@
         "raw_caster_id": "tokita",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-18T11:12:45+09:00"
+        "source_checked_at": "2026-12-18T17:10:50+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -2880,7 +2880,7 @@
         "raw_caster_id": "ailin",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-18T11:12:45+09:00"
+        "source_checked_at": "2026-12-18T17:10:50+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -2900,7 +2900,7 @@
         "raw_caster_id": null,
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-18T11:12:45+09:00"
+        "source_checked_at": "2026-12-18T17:10:50+09:00"
       },
       "confirmed": null,
       "status": "unverified",
@@ -2920,7 +2920,7 @@
         "raw_caster_id": null,
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-18T11:12:45+09:00"
+        "source_checked_at": "2026-12-18T17:10:50+09:00"
       },
       "confirmed": null,
       "status": "unverified",
@@ -2940,7 +2940,7 @@
         "raw_caster_id": "uozumi",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-18T11:12:45+09:00"
+        "source_checked_at": "2026-12-18T17:10:50+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -2960,7 +2960,7 @@
         "raw_caster_id": "okamoto2023",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-18T11:12:45+09:00"
+        "source_checked_at": "2026-12-18T17:10:50+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -2980,7 +2980,7 @@
         "raw_caster_id": "aohara2023",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-18T11:12:45+09:00"
+        "source_checked_at": "2026-12-18T17:10:50+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -3000,7 +3000,47 @@
         "raw_caster_id": "kobayashi",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-18T11:12:45+09:00"
+        "source_checked_at": "2026-12-18T17:10:50+09:00"
+      },
+      "confirmed": null,
+      "status": "scheduled",
+      "youtube_video_id": null,
+      "changes": []
+    },
+    {
+      "id": "2026-12-19T17:00",
+      "date_jst": "2026-12-19",
+      "slot_start_jst": "17:00",
+      "program": "ウェザーニュースLiVE・イブニング",
+      "date_basis": "rolling_schedule",
+      "role": "presenter",
+      "planned": {
+        "caster_id": "yamagishi",
+        "caster_name": "山岸 愛梨",
+        "raw_caster_id": "ailin",
+        "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
+        "source_type": "official_schedule",
+        "source_checked_at": "2026-12-18T17:10:50+09:00"
+      },
+      "confirmed": null,
+      "status": "scheduled",
+      "youtube_video_id": null,
+      "changes": []
+    },
+    {
+      "id": "2026-12-19T20:00",
+      "date_jst": "2026-12-19",
+      "slot_start_jst": "20:00",
+      "program": "ウェザーニュースLiVE・ムーン",
+      "date_basis": "rolling_schedule",
+      "role": "presenter",
+      "planned": {
+        "caster_id": "komaki",
+        "caster_name": "駒木 結衣",
+        "raw_caster_id": "komaki2018",
+        "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
+        "source_type": "official_schedule",
+        "source_checked_at": "2026-12-18T17:10:50+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
