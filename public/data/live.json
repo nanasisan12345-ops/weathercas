@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T17:10:50+09:00",
+  "checked_at": "2026-12-18T23:58:01+09:00",
   "state": "listed",
   "video": {
-    "id": "jYAp3Yb9hgQ",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月18日(金) ／夜は北海道吹雪で視界不良のおそれ〈ウェザーニュースLiVEイブニング・戸北美月／宇野沢達也〉",
+    "id": "1nezELq-o80",
+    "title": "【ライブ】北海道東方沖でM7.2の地震 震度5強 津波被害の心配なし 最新天気ニュース・地震情報 2026年12月18日(金)20:00〜 ／〈ウェザーニュースLiVEムーン・山岸愛梨／宇野沢達也〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-17T15:56:26+09:00"
+    "published_at": "2026-12-17T23:39:30+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "exUZqObpz-E",
+      "title": "【地震速報】北海道で最大震度5弱 長周期地震動階級2も観測 揺れが長く続く 津波被害の心配なし",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-18T22:47:56+09:00"
+    },
+    {
+      "id": "LZfgZT4tWCk",
+      "title": "【関東の雪】東京は日曜夜から雪に変わる予想　月曜の朝の路面状況に注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-18T20:04:54+09:00"
+    },
     {
       "id": "tKGDXM4K8AQ",
       "title": "【荒天警戒】明日にかけて北日本で荒天　暴風に雨や雪が加わり視界不良に",
@@ -28,19 +40,7 @@
       "title": "【関東雪情報】日曜は東京も雨から雪へ 23区など都心部でも積雪のおそれ／甲信地方は大雪警戒",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-18T13:38:05+09:00"
-    },
-    {
-      "id": "WMv-HeFl2DI",
-      "title": "【12月18日】関東は晴れて久しぶりに気温上昇 東京は11月中旬並みの17℃",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-18T09:38:26+09:00"
-    },
-    {
-      "id": "TRJFCCE-now",
-      "title": "【雨雪情報】北日本は雪や雨　強風による横殴りの雨や吹雪に注意",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-18T06:57:24+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-18T17:10:50+09:00"
+  "archives_checked_at": "2026-12-18T23:58:01+09:00"
 }
