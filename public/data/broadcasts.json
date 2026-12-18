@@ -3243,6 +3243,15 @@
     },
     {
       "date_jst": "2026-12-18",
+      "slot_start_jst": "14:00",
+      "program": "アフタヌーン",
+      "caster_name": "小林李衣奈",
+      "forecaster_name": "宇野沢達也",
+      "video_id": "f5DhMkyIiaw",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-18&TO=2026-12-18"
+    },
+    {
+      "date_jst": "2026-12-18",
       "slot_start_jst": "17:00",
       "program": "イブニング",
       "caster_name": "戸北美月",
@@ -3258,6 +3267,24 @@
       "forecaster_name": "宇野沢達也",
       "video_id": "1nezELq-o80",
       "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-18",
+      "slot_start_jst": "23:00",
+      "program": "【ライブ】最新天気ニュース・地震情報 2026年12月18日(金)23:00〜／週末は関東平野部も雪の可能性　関東甲信の山沿いは大雪のおそれ〈ウェザーニュースLiVE〉",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "R1NhIcbnSm0",
+      "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-18",
+      "slot_start_jst": null,
+      "program": "【みんなの声】本格的な寒さ到来 電気代意識調査〈ソーラーパートナーズ × ウェザーニュース〉",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "J_Vq9qKhKgw",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-18&TO=2026-12-18"
     }
   ]
 }

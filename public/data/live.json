@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T23:58:01+09:00",
+  "checked_at": "2026-12-19T04:27:55+09:00",
   "state": "listed",
   "video": {
-    "id": "1nezELq-o80",
-    "title": "【ライブ】北海道東方沖でM7.2の地震 震度5強 津波被害の心配なし 最新天気ニュース・地震情報 2026年12月18日(金)20:00〜 ／〈ウェザーニュースLiVEムーン・山岸愛梨／宇野沢達也〉",
+    "id": "R1NhIcbnSm0",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月18日(金)23:00〜／週末は関東平野部も雪の可能性　関東甲信の山沿いは大雪のおそれ〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-17T23:39:30+09:00"
+    "published_at": "2026-12-17T23:36:39+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "ZkgJHxGLXqk",
+      "title": "【関東の雪】雪に変わるタイミングと最新シナリオ",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-19T02:09:13+09:00"
+    },
+    {
+      "id": "EgD8D35MrDI",
+      "title": "【防災速報】北海道・三陸沖後発地震注意情報を発表　今後1週間程度は平時よりも巨大地震の発生に注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-19T01:54:54+09:00"
+    },
     {
       "id": "exUZqObpz-E",
       "title": "【地震速報】北海道で最大震度5弱 長周期地震動階級2も観測 揺れが長く続く 津波被害の心配なし",
@@ -28,19 +40,7 @@
       "title": "【荒天警戒】明日にかけて北日本で荒天　暴風に雨や雪が加わり視界不良に",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-18T16:12:18+09:00"
-    },
-    {
-      "id": "9mwG-jrkc8Y",
-      "title": "【交通影響】週末日曜日は関東で雪予報／高速道路・電車・飛行機への影響は？",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-18T14:18:00+09:00"
-    },
-    {
-      "id": "SY16kUWuq0U",
-      "title": "【関東雪情報】日曜は東京も雨から雪へ 23区など都心部でも積雪のおそれ／甲信地方は大雪警戒",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-18T13:38:05+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-18T23:58:01+09:00"
+  "archives_checked_at": "2026-12-19T04:27:55+09:00"
 }
