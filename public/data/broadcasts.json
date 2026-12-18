@@ -3285,6 +3285,15 @@
       "forecaster_name": null,
       "video_id": "J_Vq9qKhKgw",
       "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-18&TO=2026-12-18"
+    },
+    {
+      "date_jst": "2026-12-19",
+      "slot_start_jst": "05:00",
+      "program": "モーニング",
+      "caster_name": "魚住茉由",
+      "forecaster_name": "山口剛央",
+      "video_id": "6zUPUCSdxn8",
+      "reference_url": null
     }
   ]
 }
