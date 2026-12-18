@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T08:09:32+09:00",
+  "checked_at": "2026-12-18T11:12:45+09:00",
   "state": "listed",
   "video": {
-    "id": "KQBVfbzXE5k",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月18日(金) ／関東は晴れて気温上昇 北日本は暴風に加えて雪や雨〈ウェザーニュースLiVEサンシャイン・岡本結子リサ／有賀哲夫〉",
+    "id": "_UzSrDDE1Dc",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月18日(金)11:00~ ／関東は晴れて気温上昇　北日本は雪や雨〈ウェザーニュースLiVEコーヒータイム・青原桃香／有賀哲夫",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-17T03:43:26+09:00"
+    "published_at": "2026-12-17T08:05:47+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "WMv-HeFl2DI",
+      "title": "【12月18日】関東は晴れて久しぶりに気温上昇 東京は11月中旬並みの17℃",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-18T09:38:26+09:00"
+    },
     {
       "id": "TRJFCCE-now",
       "title": "【雨雪情報】北日本は雪や雨　強風による横殴りの雨や吹雪に注意",
@@ -19,7 +25,7 @@
     },
     {
       "id": "7T9uNpiPCn0",
-      "title": "【南岸低気圧 予測】関東の雪　AIモデルと物理モデルで見解に違い",
+      "title": "【南岸低気圧 予測】東京の雪　AIモデルと物理モデルで見解に違い",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-17T23:30:26+09:00"
     },
@@ -34,13 +40,7 @@
       "title": "【低気圧が急発達】あす北日本で暴風・猛吹雪のおそれ",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-17T16:34:57+09:00"
-    },
-    {
-      "id": "AUaRywGxNa8",
-      "title": "【現在の最新見解は】20日は関東平野部でも雪の可能性",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-17T13:18:47+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-18T08:09:32+09:00"
+  "archives_checked_at": "2026-12-18T11:12:45+09:00"
 }
