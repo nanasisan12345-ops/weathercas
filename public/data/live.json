@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T07:58:07+09:00",
+  "checked_at": "2026-12-19T10:52:29+09:00",
   "state": "listed",
   "video": {
-    "id": "6zUPUCSdxn8",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月19日(土) ／北日本から北陸は強風と雪や雨〈ウェザーニュースLiVEモーニング・魚住茉由／山口剛央〉",
+    "id": "wR26MDx1pHg",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月19日(土) ／北日本は吹雪に注意　西から雨で全国的に冷える〈ウェザーニュースLiVEサンシャイン・岡本結子リサ／山口剛央〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-18T01:09:54+09:00"
+    "published_at": "2026-12-17T04:10:38+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
@@ -42,5 +42,5 @@
       "published_at": "2026-12-18T22:47:56+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-19T07:58:07+09:00"
+  "archives_checked_at": "2026-12-19T10:52:29+09:00"
 }
