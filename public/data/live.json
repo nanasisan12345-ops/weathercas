@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T10:52:29+09:00",
+  "checked_at": "2026-12-19T16:04:55+09:00",
   "state": "listed",
   "video": {
-    "id": "wR26MDx1pHg",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月19日(土) ／北日本は吹雪に注意　西から雨で全国的に冷える〈ウェザーニュースLiVEサンシャイン・岡本結子リサ／山口剛央〉",
+    "id": "iM6TWPsvGRM",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月19日(土)／全国的に気温低下　北日本は吹雪〈ウェザーニュースLiVEアフタヌーン・小林李衣奈／内藤邦裕〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-17T04:10:38+09:00"
+    "published_at": "2026-12-18T10:40:12+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "5bMy-8mipYw",
+      "title": "【ライブ配信終了】最新天気ニュース・地震情報 2026年12月19日(土) ／全国的に気温低下　北日本は吹雪〈ウェザーニュースLiVEコーヒータイム・青原桃香／山口剛央〉",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-19T14:10:03+09:00"
+    },
+    {
+      "id": "I5aQcOfTrAI",
+      "title": "【地震情報】北海道東方沖でM7.4の地震 後発地震注意情報と過去の傾向から見る今後の注意点を解説",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-19T12:25:50+09:00"
+    },
     {
       "id": "fJlEHDyl724",
       "title": "【地震対策】冬の大地震  雪によるリスクとやっておきたい備え",
@@ -28,19 +40,7 @@
       "title": "【関東の雪】雪に変わるタイミングと最新シナリオ",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-19T02:09:13+09:00"
-    },
-    {
-      "id": "EgD8D35MrDI",
-      "title": "【防災速報】北海道・三陸沖後発地震注意情報を発表　今後1週間程度は平時よりも巨大地震の発生に注意",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-19T01:54:54+09:00"
-    },
-    {
-      "id": "exUZqObpz-E",
-      "title": "【地震速報】北海道で最大震度5弱 長周期地震動階級2も観測 揺れが長く続く 津波被害の心配なし",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-18T22:47:56+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-19T10:52:29+09:00"
+  "archives_checked_at": "2026-12-19T16:04:55+09:00"
 }

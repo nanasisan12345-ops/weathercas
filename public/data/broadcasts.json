@@ -3303,6 +3303,15 @@
       "forecaster_name": "山口剛央",
       "video_id": "wR26MDx1pHg",
       "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-19",
+      "slot_start_jst": "14:00",
+      "program": "アフタヌーン",
+      "caster_name": "小林李衣奈",
+      "forecaster_name": "内藤邦裕",
+      "video_id": "iM6TWPsvGRM",
+      "reference_url": null
     }
   ]
 }
