@@ -3306,6 +3306,15 @@
     },
     {
       "date_jst": "2026-12-19",
+      "slot_start_jst": "11:00",
+      "program": "コーヒータイム",
+      "caster_name": "青原桃香",
+      "forecaster_name": "山口剛央",
+      "video_id": "5bMy-8mipYw",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-19&TO=2026-12-19"
+    },
+    {
+      "date_jst": "2026-12-19",
       "slot_start_jst": "14:00",
       "program": "アフタヌーン",
       "caster_name": "小林李衣奈",
@@ -3315,12 +3324,48 @@
     },
     {
       "date_jst": "2026-12-19",
+      "slot_start_jst": "17:00",
+      "program": "イブニング",
+      "caster_name": "山岸愛梨",
+      "forecaster_name": "内藤邦裕",
+      "video_id": "025N1b-DvnI",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-19&TO=2026-12-19"
+    },
+    {
+      "date_jst": "2026-12-19",
       "slot_start_jst": "20:00",
       "program": "ムーン",
       "caster_name": "駒木結衣",
       "forecaster_name": "内藤邦裕",
       "video_id": "VRspXVU4zZI",
       "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-19",
+      "slot_start_jst": "23:00",
+      "program": "【ライブ】最新天気ニュース・地震情報 2026年12月19日(土)23:00〜／あす南岸低気圧が通過　関東平野部では雨が雪に変化〈ウェザーニュースLiVE〉",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "5GGVQPP3JZs",
+      "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-19",
+      "slot_start_jst": null,
+      "program": "【トップバリュコレクション特別LIVE】配信番組企画の裏側ぜんぶトークしますSP",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "Bk1nT9RTiY4",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-19&TO=2026-12-19"
+    },
+    {
+      "date_jst": "2026-12-19",
+      "slot_start_jst": null,
+      "program": "【大塚製薬×ウェザーニューズ】気圧アップデート特番第１回｜身近な気圧の仕組みと体調の関わり",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "W6gUFCM3eLM",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-19&TO=2026-12-19"
     }
   ]
 }

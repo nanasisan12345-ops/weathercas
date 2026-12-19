@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T22:08:15+09:00",
+  "checked_at": "2026-12-20T02:34:41+09:00",
   "state": "listed",
   "video": {
-    "id": "VRspXVU4zZI",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月19日(土)20:00~ ／明日の夜は東京でも雪に　週明けは積雪の可能性〈ウェザーニュースLiVEムーン・駒木結衣／内藤邦裕〉",
+    "id": "5GGVQPP3JZs",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月19日(土)23:00〜／あす南岸低気圧が通過　関東平野部では雨が雪に変化〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-19T01:05:26+09:00"
+    "published_at": "2026-12-19T00:59:14+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "IrAi2GVJkhk",
+      "title": "【関東の雪】都心の積雪は？  最新の降雪範囲とピーク時間",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-19T22:59:15+09:00"
+    },
     {
       "id": "LRzOMq8PAmE",
       "title": "【最新見解】関東の積雪の可能性は？ いつから雪に変わる？",
@@ -34,13 +40,7 @@
       "title": "【雨雪情報】北日本から北陸は雪や雨に加え強風 北海道は吹雪に注意",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-19T06:58:26+09:00"
-    },
-    {
-      "id": "ZkgJHxGLXqk",
-      "title": "【関東の雪】雪に変わるタイミングと最新シナリオ",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-19T02:09:13+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-19T22:08:15+09:00"
+  "archives_checked_at": "2026-12-20T02:34:41+09:00"
 }
