@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T16:04:55+09:00",
+  "checked_at": "2026-12-19T22:08:15+09:00",
   "state": "listed",
   "video": {
-    "id": "iM6TWPsvGRM",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月19日(土)／全国的に気温低下　北日本は吹雪〈ウェザーニュースLiVEアフタヌーン・小林李衣奈／内藤邦裕〉",
+    "id": "VRspXVU4zZI",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月19日(土)20:00~ ／明日の夜は東京でも雪に　週明けは積雪の可能性〈ウェザーニュースLiVEムーン・駒木結衣／内藤邦裕〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-18T10:40:12+09:00"
+    "published_at": "2026-12-19T01:05:26+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
     {
-      "id": "5bMy-8mipYw",
-      "title": "【ライブ配信終了】最新天気ニュース・地震情報 2026年12月19日(土) ／全国的に気温低下　北日本は吹雪〈ウェザーニュースLiVEコーヒータイム・青原桃香／山口剛央〉",
+      "id": "LRzOMq8PAmE",
+      "title": "【最新見解】関東の積雪の可能性は？ いつから雪に変わる？",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-19T14:10:03+09:00"
+      "published_at": "2026-12-19T19:39:54+09:00"
     },
     {
       "id": "I5aQcOfTrAI",
@@ -42,5 +42,5 @@
       "published_at": "2026-12-19T02:09:13+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-19T16:04:55+09:00"
+  "archives_checked_at": "2026-12-19T22:08:15+09:00"
 }
