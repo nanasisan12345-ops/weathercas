@@ -3405,12 +3405,39 @@
     },
     {
       "date_jst": "2026-12-20",
+      "slot_start_jst": "17:00",
+      "program": "イブニング",
+      "caster_name": "駒木結衣",
+      "forecaster_name": "内藤邦裕",
+      "video_id": "8cggteUmmY0",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-20&TO=2026-12-20"
+    },
+    {
+      "date_jst": "2026-12-20",
       "slot_start_jst": "20:00",
       "program": "ムーン",
       "caster_name": "戸北美月",
       "forecaster_name": "内藤邦裕",
       "video_id": "qInWr5oHkOE",
       "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-20",
+      "slot_start_jst": "23:00",
+      "program": "【ライブ】最新天気ニュース・地震情報 2026年12月20日(日)23:00〜／東京多摩や埼玉県内で積雪　明日朝は路面凍結に注意〈ウェザーニュースLiVE〉",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "0jp9d76xspk",
+      "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-20",
+      "slot_start_jst": null,
+      "program": "【週刊地震情報】北海道東方沖でM7.4　3回目の北海道・三陸沖後発地震注意情報",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "vIRJ-NQHuHw",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-20&TO=2026-12-20"
     }
   ]
 }
