@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T02:57:57+09:00",
+  "checked_at": "2026-12-21T06:03:15+09:00",
   "state": "listed",
   "video": {
-    "id": "0jp9d76xspk",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月20日(日)23:00〜／東京多摩や埼玉県内で積雪　明日朝は路面凍結に注意〈ウェザーニュースLiVE〉",
+    "id": "8LfFsLXf9Ic",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月21日(月) ／関東は朝まで雪や路面凍結に注意〈ウェザーニュースLiVEモーニング・松本真央／有賀哲夫〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-20T00:05:48+09:00"
+    "published_at": "2026-12-20T01:13:44+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
@@ -42,5 +42,5 @@
       "published_at": "2026-12-20T12:34:54+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-21T02:57:57+09:00"
+  "archives_checked_at": "2026-12-21T06:03:15+09:00"
 }
