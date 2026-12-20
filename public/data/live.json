@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T10:58:23+09:00",
+  "checked_at": "2026-12-20T16:35:04+09:00",
   "state": "listed",
   "video": {
-    "id": "hMCx1w0LK5s",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月20日(日) ／関東平野部では雨から雪へ 南岸低気圧が通過〈ウェザーニュースLiVEコーヒータイム・岡本結子リサ／山口剛央〉",
+    "id": "c1Baaro2B2o",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月20日(日)／関東平野部では雨から雪へ 南岸低気圧が通過〈ウェザーニュースLiVEアフタヌーン・青原桃香／内藤邦裕〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-19T06:24:59+09:00"
+    "published_at": "2026-12-19T09:36:42+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "vIRJ-NQHuHw",
+      "title": "【週刊地震情報】北海道東方沖でM7.4　3回目の北海道・三陸沖後発地震注意情報",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-20T14:54:34+09:00"
+    },
+    {
+      "id": "MZ_Vf1lCYdE",
+      "title": "【雪情報】長野は広い範囲で雪が継続 　甲信地方は積雪増加と路面状況の悪化に注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-20T12:34:54+09:00"
+    },
     {
       "id": "UfizpZQeJNg",
       "title": "【関東の雪】東京は夜に雨から雪へ 明日の朝は道路凍結に注意（20日6時更新）",
@@ -28,19 +40,7 @@
       "title": "【最新見解】関東の積雪の可能性は？ いつから雪に変わる？",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-19T19:39:54+09:00"
-    },
-    {
-      "id": "I5aQcOfTrAI",
-      "title": "【地震情報】北海道東方沖でM7.4の地震 後発地震注意情報と過去の傾向から見る今後の注意点を解説",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-19T12:25:50+09:00"
-    },
-    {
-      "id": "fJlEHDyl724",
-      "title": "【地震対策】冬の大地震  雪によるリスクとやっておきたい備え",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-19T07:22:31+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-20T10:58:23+09:00"
+  "archives_checked_at": "2026-12-20T16:35:04+09:00"
 }
