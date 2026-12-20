@@ -1,16 +1,34 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T16:35:04+09:00",
+  "checked_at": "2026-12-20T22:44:45+09:00",
   "state": "listed",
   "video": {
-    "id": "c1Baaro2B2o",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月20日(日)／関東平野部では雨から雪へ 南岸低気圧が通過〈ウェザーニュースLiVEアフタヌーン・青原桃香／内藤邦裕〉",
+    "id": "qInWr5oHkOE",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月20日(日)20:00〜 ／関東の雪のエリアが北と西から拡大　積雪や路面凍結に注意〈ウェザーニュースLiVEムーン・戸北美月／内藤邦裕〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-19T09:36:42+09:00"
+    "published_at": "2026-12-20T00:04:19+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "_wJRlTRlLfg",
+      "title": "【関東雪情報】関東の雪、この先どこで積もる？明朝は路面凍結に警戒",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-20T21:34:35+09:00"
+    },
+    {
+      "id": "PgPjBZJFK4Y",
+      "title": "【関東雪情報】東京都心で積雪の可能性も　 21日朝は平地でも路面凍結に注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-20T20:03:04+09:00"
+    },
+    {
+      "id": "4qatPEsnANM",
+      "title": "【雪情報】関東甲信は夜にかけ雪の範囲拡大 明日にかけて路面凍結に注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-20T18:17:24+09:00"
+    },
     {
       "id": "vIRJ-NQHuHw",
       "title": "【週刊地震情報】北海道東方沖でM7.4　3回目の北海道・三陸沖後発地震注意情報",
@@ -22,25 +40,7 @@
       "title": "【雪情報】長野は広い範囲で雪が継続 　甲信地方は積雪増加と路面状況の悪化に注意",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-20T12:34:54+09:00"
-    },
-    {
-      "id": "UfizpZQeJNg",
-      "title": "【関東の雪】東京は夜に雨から雪へ 明日の朝は道路凍結に注意（20日6時更新）",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-20T07:04:40+09:00"
-    },
-    {
-      "id": "IrAi2GVJkhk",
-      "title": "【関東の雪】都心の積雪は？  最新の降雪範囲とピーク時間",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-19T22:59:15+09:00"
-    },
-    {
-      "id": "LRzOMq8PAmE",
-      "title": "【最新見解】関東の積雪の可能性は？ いつから雪に変わる？",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-19T19:39:54+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-20T16:35:04+09:00"
+  "archives_checked_at": "2026-12-20T22:44:45+09:00"
 }

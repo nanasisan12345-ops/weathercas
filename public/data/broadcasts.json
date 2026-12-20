@@ -3402,6 +3402,15 @@
       "forecaster_name": "内藤邦裕",
       "video_id": "c1Baaro2B2o",
       "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-20",
+      "slot_start_jst": "20:00",
+      "program": "ムーン",
+      "caster_name": "戸北美月",
+      "forecaster_name": "内藤邦裕",
+      "video_id": "qInWr5oHkOE",
+      "reference_url": null
     }
   ]
 }

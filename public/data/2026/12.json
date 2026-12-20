@@ -3200,7 +3200,7 @@
         "raw_caster_id": "tokita",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-20T16:35:04+09:00"
+        "source_checked_at": "2026-12-20T22:44:45+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -3220,7 +3220,7 @@
         "raw_caster_id": null,
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-20T16:35:04+09:00"
+        "source_checked_at": "2026-12-20T22:44:45+09:00"
       },
       "confirmed": null,
       "status": "unverified",
@@ -3235,17 +3235,30 @@
       "date_basis": "rolling_schedule",
       "role": "presenter",
       "planned": {
-        "caster_id": null,
-        "caster_name": null,
-        "raw_caster_id": null,
+        "caster_id": "fukuyoshi",
+        "caster_name": "福吉 貴文",
+        "raw_caster_id": "fukuyoshi",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-20T16:35:04+09:00"
+        "source_checked_at": "2026-12-20T22:44:45+09:00"
       },
       "confirmed": null,
-      "status": "unverified",
+      "status": "scheduled",
       "youtube_video_id": null,
-      "changes": []
+      "changes": [
+        {
+          "changed_at": "2026-12-20T22:44:45+09:00",
+          "previous_program": "ウェザーニュースLiVE",
+          "previous_plan": {
+            "caster_id": null,
+            "caster_name": null,
+            "raw_caster_id": null,
+            "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
+            "source_type": "official_schedule",
+            "source_checked_at": "2026-12-20T16:35:04+09:00"
+          }
+        }
+      ]
     },
     {
       "id": "2026-12-21T05:00",
@@ -3260,7 +3273,7 @@
         "raw_caster_id": "matsumoto2025",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-20T16:35:04+09:00"
+        "source_checked_at": "2026-12-20T22:44:45+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -3280,7 +3293,7 @@
         "raw_caster_id": "uozumi",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-20T16:35:04+09:00"
+        "source_checked_at": "2026-12-20T22:44:45+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -3300,7 +3313,7 @@
         "raw_caster_id": "shirai",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-20T16:35:04+09:00"
+        "source_checked_at": "2026-12-20T22:44:45+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -3320,7 +3333,7 @@
         "raw_caster_id": "kobayashi",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-20T16:35:04+09:00"
+        "source_checked_at": "2026-12-20T22:44:45+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -3340,10 +3353,50 @@
         "raw_caster_id": "ogawa",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2026-12-20T16:35:04+09:00"
+        "source_checked_at": "2026-12-20T22:44:45+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
+      "youtube_video_id": null,
+      "changes": []
+    },
+    {
+      "id": "2026-12-21T20:00",
+      "date_jst": "2026-12-21",
+      "slot_start_jst": "20:00",
+      "program": "ウェザーニュースLiVE・ムーン",
+      "date_basis": "rolling_schedule",
+      "role": "presenter",
+      "planned": {
+        "caster_id": "tokita",
+        "caster_name": "戸北 美月",
+        "raw_caster_id": "tokita",
+        "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
+        "source_type": "official_schedule",
+        "source_checked_at": "2026-12-20T22:44:45+09:00"
+      },
+      "confirmed": null,
+      "status": "scheduled",
+      "youtube_video_id": null,
+      "changes": []
+    },
+    {
+      "id": "2026-12-21T23:00",
+      "date_jst": "2026-12-21",
+      "slot_start_jst": "23:00",
+      "program": "ウェザーニュースLiVE",
+      "date_basis": "rolling_schedule",
+      "role": "presenter",
+      "planned": {
+        "caster_id": null,
+        "caster_name": null,
+        "raw_caster_id": null,
+        "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
+        "source_type": "official_schedule",
+        "source_checked_at": "2026-12-20T22:44:45+09:00"
+      },
+      "confirmed": null,
+      "status": "unverified",
       "youtube_video_id": null,
       "changes": []
     }
