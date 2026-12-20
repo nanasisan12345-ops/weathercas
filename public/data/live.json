@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T08:17:39+09:00",
+  "checked_at": "2026-12-20T10:58:23+09:00",
   "state": "listed",
   "video": {
-    "id": "15C68DhYsE8",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月20日(日)／関東平野部では雨から雪へ 南岸低気圧が通過　〈ウェザーニュースLiVEサンシャイン・松本真央／山口剛央〉",
+    "id": "hMCx1w0LK5s",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月20日(日) ／関東平野部では雨から雪へ 南岸低気圧が通過〈ウェザーニュースLiVEコーヒータイム・岡本結子リサ／山口剛央〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-19T06:13:42+09:00"
+    "published_at": "2026-12-19T06:24:59+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
@@ -42,5 +42,5 @@
       "published_at": "2026-12-19T07:22:31+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-20T08:17:39+09:00"
+  "archives_checked_at": "2026-12-20T10:58:23+09:00"
 }
