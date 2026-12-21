@@ -1,16 +1,34 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T14:53:41+09:00",
+  "checked_at": "2026-12-21T23:09:30+09:00",
   "state": "listed",
   "video": {
-    "id": "0PgQnq1C2HY",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月21日(月)／関東 午後は雨雪やむも気温は上がらず〈ウェザーニュースLiVEアフタヌーン・小林李衣奈／宇野沢達也〉",
+    "id": "5iYRokysks0",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月21日(月)23:00〜／〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-20T09:19:05+09:00"
+    "published_at": "2026-12-20T23:53:55+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "Gqq3hTFRUEo",
+      "title": "【関東】関東甲信は明日の朝も路面凍結に注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-21T21:26:18+09:00"
+    },
+    {
+      "id": "GOmw-3G-UX0",
+      "title": "【週間天気】12月25日クリスマスは広範囲で雨 北海道は雪となり外出時は雨具が必要",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-21T20:25:51+09:00"
+    },
+    {
+      "id": "RObwxutBbNY",
+      "title": "【明日の天気】12月22日(火)は広く晴れて日差しが届く 寒さは和らぐも朝晩の冷え込みに注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-21T19:41:38+09:00"
+    },
     {
       "id": "uLKrPIJg_jA",
       "title": "【週間天気予報】25日(金)クリスマスは広範囲で雨 26日(土)から強い冬型と寒気南下で西日本でも雪に",
@@ -22,25 +40,7 @@
       "title": "関東の雪・路面状況まとめ｜東京23区は積雪なしも多摩・八王子など内陸や山沿いで積雪・凍結の報告",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-21T09:50:53+09:00"
-    },
-    {
-      "id": "8JUHX6ODb4g",
-      "title": "【関東の天気】再び雨や雪の雲がかかる 内陸部も次第に雪から雨へ変わる",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-21T06:59:30+09:00"
-    },
-    {
-      "id": "_wJRlTRlLfg",
-      "title": "【関東雪情報】関東の雪、この先どこで積もる？明朝は路面凍結に警戒",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-20T21:34:35+09:00"
-    },
-    {
-      "id": "PgPjBZJFK4Y",
-      "title": "【関東雪情報】東京都心で積雪の可能性も　 21日朝は平地でも路面凍結に注意",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-20T20:03:04+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-21T14:53:41+09:00"
+  "archives_checked_at": "2026-12-21T23:09:30+09:00"
 }
