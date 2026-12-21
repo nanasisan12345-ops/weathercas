@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T06:03:15+09:00",
+  "checked_at": "2026-12-21T09:19:49+09:00",
   "state": "listed",
   "video": {
-    "id": "8LfFsLXf9Ic",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月21日(月) ／関東は朝まで雪や路面凍結に注意〈ウェザーニュースLiVEモーニング・松本真央／有賀哲夫〉",
+    "id": "5dVxkA-naaA",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月21日(月) ／関東の北部や内陸で積雪 都心は積雪なし〈ウェザーニュースLiVEサンシャイン・魚住茉由／有賀哲夫〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-20T01:13:44+09:00"
+    "published_at": "2026-12-20T05:04:00+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "8JUHX6ODb4g",
+      "title": "【関東の天気】再び雨や雪の雲がかかる 内陸部も次第に雪から雨へ変わる",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-21T06:59:30+09:00"
+    },
     {
       "id": "_wJRlTRlLfg",
       "title": "【関東雪情報】関東の雪、この先どこで積もる？明朝は路面凍結に警戒",
@@ -34,13 +40,7 @@
       "title": "【週刊地震情報】北海道東方沖でM7.4　3回目の北海道・三陸沖後発地震注意情報",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-20T14:54:34+09:00"
-    },
-    {
-      "id": "MZ_Vf1lCYdE",
-      "title": "【雪情報】長野は広い範囲で雪が継続 　甲信地方は積雪増加と路面状況の悪化に注意",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-20T12:34:54+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-21T06:03:15+09:00"
+  "archives_checked_at": "2026-12-21T09:19:49+09:00"
 }
