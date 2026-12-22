@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T02:30:24+09:00",
+  "checked_at": "2026-12-23T07:18:46+09:00",
   "state": "listed",
   "video": {
-    "id": "Ztj5dX3CVog",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月22日(火)23:00〜／〈ウェザーニュースLiVE〉",
+    "id": "qU_tUSOm6rg",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月23日(水) ／ゆっくり天気は下り坂　全国的に寒さは控えめ〈ウェザーニュースLiVEモーニング・福吉貴文／飯島栄一〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-22T00:15:12+09:00"
+    "published_at": "2026-12-22T00:23:38+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "1WNEHCxw2MU",
+      "title": "【雨情報】関東を含む東日本から西日本の太平洋側は天気下り坂 今夜遅くにかけて広く本降りの雨",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-23T07:02:20+09:00"
+    },
     {
       "id": "qqFffhbPnEI",
       "title": "【気象解説】26日(土)の関東で短時間に強まる雪に注意 上空に強い寒気流入で急な天気変化の恐れ",
@@ -34,13 +40,7 @@
       "title": "【寒波到来】週末26日以降は全国的に真冬並みの寒さ 東京・名古屋も最低気温0℃予想",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-22T17:25:28+09:00"
-    },
-    {
-      "id": "rWudeAZNXM4",
-      "title": "【気象×経済】スーパーエルニーニョに伴う暖冬 今冬は光熱費が1世帯あたり2710円お得に？　経済影響を金額で可視化＜独自システム「ROI Generator」より＞第6回",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-22T16:43:18+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-23T02:30:24+09:00"
+  "archives_checked_at": "2026-12-23T07:18:46+09:00"
 }
