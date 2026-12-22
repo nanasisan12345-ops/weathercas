@@ -3510,6 +3510,15 @@
       "forecaster_name": "飯島栄一",
       "video_id": "SxksyTnOLyw",
       "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-22",
+      "slot_start_jst": "11:00",
+      "program": "コーヒータイム",
+      "caster_name": "田辺真南葉",
+      "forecaster_name": "飯島栄一",
+      "video_id": "AFoAjyfqJ6A",
+      "reference_url": null
     }
   ]
 }
