@@ -1,16 +1,34 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-22T12:11:09+09:00",
+  "checked_at": "2026-12-22T19:03:22+09:00",
   "state": "listed",
   "video": {
-    "id": "AFoAjyfqJ6A",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月22日(火) ／冬至 関東から九州は青空広がる〈ウェザーニュースLiVEコーヒータイム・田辺真南葉／飯島栄一〉",
+    "id": "ghQimIJLB1A",
+    "title": "【冬の寒さ対策】まだ使ってないの？プロが教えるガスの快適生活！わが家の冬、快適作戦会議／2026年12月22日(火)19:00〜〈東邦ガス×ウェザーニュース〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-21T15:03:36+09:00"
+    "published_at": "2026-12-17T17:17:41+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "v_Xiu_wuWT0",
+      "title": "【寒波到来】週末26日以降は全国的に真冬並みの寒さ 東京・名古屋も最低気温0℃予想",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-22T17:25:28+09:00"
+    },
+    {
+      "id": "rWudeAZNXM4",
+      "title": "【気象×経済】スーパーエルニーニョに伴う暖冬 今冬は光熱費が1世帯あたり2710円お得に？　経済影響を金額で可視化＜独自システム「ROI Generator」より＞第6回",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-22T16:43:18+09:00"
+    },
+    {
+      "id": "vfIzWxBKc2M",
+      "title": "【週間天気予報】25日(金)クリスマスは広範囲で雨の予想 その後は強い冬型の気圧配置へ",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-22T14:20:42+09:00"
+    },
     {
       "id": "MmG_pVc5NPA",
       "title": "【寒い朝】東京や大阪は今季一番の冷え込み 朝と昼間気温差大 服装調節が必須",
@@ -22,25 +40,7 @@
       "title": "【関東】関東甲信は明日の朝も路面凍結に注意",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-21T21:26:18+09:00"
-    },
-    {
-      "id": "GOmw-3G-UX0",
-      "title": "【週間天気】12月25日クリスマスは広範囲で雨 北海道は雪となり外出時は雨具が必要",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-21T20:25:51+09:00"
-    },
-    {
-      "id": "RObwxutBbNY",
-      "title": "【明日の天気】12月22日(火)は広く晴れて日差しが届く 寒さは和らぐも朝晩の冷え込みに注意",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-21T19:41:38+09:00"
-    },
-    {
-      "id": "uLKrPIJg_jA",
-      "title": "【週間天気予報】25日(金)クリスマスは広範囲で雨 26日(土)から強い冬型と寒気南下で西日本でも雪に",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-21T14:10:55+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-22T12:11:09+09:00"
+  "archives_checked_at": "2026-12-22T19:03:22+09:00"
 }
