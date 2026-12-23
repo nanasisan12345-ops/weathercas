@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-24T01:22:33+09:00",
+  "checked_at": "2026-12-24T06:24:33+09:00",
   "state": "listed",
   "video": {
-    "id": "rd8cJT2YNd8",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月23日(水)23:00〜／北日本は雪や雨　関東は天気が回復し過ごしやすい体感〈ウェザーニュースLiVE〉",
+    "id": "SZGFAWNsSTU",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月24日(木) ／北日本は日本海側を中心に雪や雨　関東は天気回復も西日本は下り坂〈ウェザーニュースLiVEモーニング・松本真央／芳野達郎〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-22T23:15:01+09:00"
+    "published_at": "2026-12-23T00:28:57+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
@@ -42,5 +42,5 @@
       "published_at": "2026-12-23T08:55:49+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-24T01:22:33+09:00"
+  "archives_checked_at": "2026-12-24T06:24:33+09:00"
 }
