@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T11:32:56+09:00",
+  "checked_at": "2026-12-23T18:00:24+09:00",
   "state": "listed",
   "video": {
-    "id": "qbxIbihuxM8",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月23日(水) ／ゆっくり天気は下り坂　全国的に寒さは控えめ〈ウェザーニュースLiVEコーヒータイム・駒木結衣／飯島栄一〉",
+    "id": "sDGHd10o7IU",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月23日(水) ／ゆっくり天気は下り坂　全国的に寒さは控えめ〈ウェザーニュースLiVEイブニング・小川千奈／宇野沢達也〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-22T05:30:15+09:00"
+    "published_at": "2026-12-22T16:26:23+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "OYGcYe3EA-U",
+      "title": "【寒波襲来】週末以降は日本海側を中心に大雪･吹雪に警戒　福岡や広島など西日本平野部でも雪に",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-23T13:54:13+09:00"
+    },
     {
       "id": "JqOw5GFmi2Q",
       "title": "【雨雪情報】北日本日本海側は午後ほど雨や雪　北海道は雪からみぞれ・雨へ変化",
@@ -19,7 +25,7 @@
     },
     {
       "id": "1WNEHCxw2MU",
-      "title": "【雨情報】関東を含む東日本から西日本の太平洋側は天気下り坂 今夜遅くにかけて広く本降りの雨",
+      "title": "【雨情報】関東など東日本から西日本太平洋側は夕方以降に本降りの雨",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-23T07:02:20+09:00"
     },
@@ -34,13 +40,7 @@
       "title": "【年末年始の天気】全体的にはすっきりしない日が多い傾向",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-22T20:25:16+09:00"
-    },
-    {
-      "id": "allXp24Zx6o",
-      "title": "【年末年始の海外天気】ソウルは氷点下10℃未満も、バンコク35℃前後など世界各国の気象傾向を解説",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-22T19:15:16+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-23T11:32:56+09:00"
+  "archives_checked_at": "2026-12-23T18:00:24+09:00"
 }
