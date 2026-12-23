@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T07:18:46+09:00",
+  "checked_at": "2026-12-23T11:32:56+09:00",
   "state": "listed",
   "video": {
-    "id": "qU_tUSOm6rg",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月23日(水) ／ゆっくり天気は下り坂　全国的に寒さは控えめ〈ウェザーニュースLiVEモーニング・福吉貴文／飯島栄一〉",
+    "id": "qbxIbihuxM8",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月23日(水) ／ゆっくり天気は下り坂　全国的に寒さは控えめ〈ウェザーニュースLiVEコーヒータイム・駒木結衣／飯島栄一〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-22T00:23:38+09:00"
+    "published_at": "2026-12-22T05:30:15+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "JqOw5GFmi2Q",
+      "title": "【雨雪情報】北日本日本海側は午後ほど雨や雪　北海道は雪からみぞれ・雨へ変化",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-23T08:55:49+09:00"
+    },
     {
       "id": "1WNEHCxw2MU",
       "title": "【雨情報】関東を含む東日本から西日本の太平洋側は天気下り坂 今夜遅くにかけて広く本降りの雨",
@@ -34,13 +40,7 @@
       "title": "【年末年始の海外天気】ソウルは氷点下10℃未満も、バンコク35℃前後など世界各国の気象傾向を解説",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-22T19:15:16+09:00"
-    },
-    {
-      "id": "v_Xiu_wuWT0",
-      "title": "【寒波到来】週末26日以降は全国的に真冬並みの寒さ 東京・名古屋も最低気温0℃予想",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-22T17:25:28+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-23T07:18:46+09:00"
+  "archives_checked_at": "2026-12-23T11:32:56+09:00"
 }
