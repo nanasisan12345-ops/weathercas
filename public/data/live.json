@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-24T06:24:33+09:00",
+  "checked_at": "2026-12-24T10:39:21+09:00",
   "state": "listed",
   "video": {
-    "id": "SZGFAWNsSTU",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月24日(木) ／北日本は日本海側を中心に雪や雨　関東は天気回復も西日本は下り坂〈ウェザーニュースLiVEモーニング・松本真央／芳野達郎〉",
+    "id": "348yZ4ASk9Y",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月24日(木)／北日本は日本海側を中心に雪や雨　〈ウェザーニュースLiVEサンシャイン田辺真南葉／芳野達郎〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-23T00:28:57+09:00"
+    "published_at": "2026-12-23T05:00:29+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "COgOCEkPH58",
+      "title": "【満月見える？】クリスマスイブに今年最も大きく見えるスーパームーン 今夜の天気は？",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-24T09:32:53+09:00"
+    },
+    {
+      "id": "p7SSQN3-gb0",
+      "title": "【雨情報】関東は天気回復も西日本は下り坂 今日12月24日(木)の雨雲予想と傘が必要な時間帯",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-24T07:09:14+09:00"
+    },
     {
       "id": "QP_YSzi2HGw",
       "title": "【今シーズン最強寒気】週末は日本海側で大雪のおそれ 西日本や近畿でも雪に",
@@ -28,19 +40,7 @@
       "title": "【クリスマスは全国的に雨や雪】26日にかけて低気圧が急発達・暴風のおそれも",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-23T17:58:17+09:00"
-    },
-    {
-      "id": "OYGcYe3EA-U",
-      "title": "【寒波襲来】週末以降は日本海側を中心に大雪･吹雪に警戒　福岡や広島など西日本平野部でも雪に",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-23T13:54:13+09:00"
-    },
-    {
-      "id": "JqOw5GFmi2Q",
-      "title": "【雨雪情報】北日本日本海側は午後ほど雨や雪　北海道は雪からみぞれ・雨へ変化",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-23T08:55:49+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-24T06:24:33+09:00"
+  "archives_checked_at": "2026-12-24T10:39:21+09:00"
 }
