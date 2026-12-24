@@ -3657,6 +3657,15 @@
     },
     {
       "date_jst": "2026-12-24",
+      "slot_start_jst": "14:00",
+      "program": "アフタヌーン",
+      "caster_name": "戸北美月",
+      "forecaster_name": "本田竜也",
+      "video_id": "HopgI4JEcyk",
+      "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-24",
       "slot_start_jst": null,
       "program": "【ライブ】最新天気ニュース・地震情報 2026年12月24日(木)／北日本は日本海側を中心に雪や雨　〈ウェザーニュースLiVEサンシャイン田辺真南葉／芳野達郎〉",
       "caster_name": null,
