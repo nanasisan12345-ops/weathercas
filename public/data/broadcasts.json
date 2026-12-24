@@ -3657,11 +3657,47 @@
     },
     {
       "date_jst": "2026-12-24",
+      "slot_start_jst": "11:00",
+      "program": "コーヒータイム",
+      "caster_name": "白井ゆかり",
+      "forecaster_name": "芳野達郎",
+      "video_id": "hhR9bZCdT5k",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-24&TO=2026-12-24"
+    },
+    {
+      "date_jst": "2026-12-24",
       "slot_start_jst": "14:00",
       "program": "アフタヌーン",
       "caster_name": "戸北美月",
       "forecaster_name": "本田竜也",
       "video_id": "HopgI4JEcyk",
+      "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-24",
+      "slot_start_jst": "17:00",
+      "program": "イブニング",
+      "caster_name": "小川千奈",
+      "forecaster_name": "本田竜也",
+      "video_id": "naMixrHoO_A",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-24&TO=2026-12-24"
+    },
+    {
+      "date_jst": "2026-12-24",
+      "slot_start_jst": "20:00",
+      "program": "ムーン",
+      "caster_name": "小林李衣奈",
+      "forecaster_name": "本田竜也",
+      "video_id": "42Cx5xZqudM",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-24&TO=2026-12-24"
+    },
+    {
+      "date_jst": "2026-12-24",
+      "slot_start_jst": "23:00",
+      "program": "【ライブ】最新天気ニュース・地震情報 2026年12月24日(木)23:00〜／クリスマスは全国的に雨や雪　気温急降下で気温差に注意〈ウェザーニュースLiVE〉",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "SnVRZCJ3vGY",
       "reference_url": null
     },
     {

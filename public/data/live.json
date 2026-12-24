@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-24T16:51:20+09:00",
+  "checked_at": "2026-12-25T00:09:05+09:00",
   "state": "listed",
   "video": {
-    "id": "HopgI4JEcyk",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月24日(木)／北日本は雪や雨　関東は晴れのイブ〈ウェザーニュースLiVEアフタヌーン・戸北美月／本田竜也〉",
+    "id": "SnVRZCJ3vGY",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月24日(木)23:00〜／クリスマスは全国的に雨や雪　気温急降下で気温差に注意〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-23T09:11:58+09:00"
+    "published_at": "2026-12-23T23:46:40+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
     {
+      "id": "kmCfVOT4sLE",
+      "title": "【2026年末年始の渋滞予測】通常より通過に約120分多くかかる高速道路渋滞も〈NEXCO中日本情報〉",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-24T22:16:29+09:00"
+    },
+    {
+      "id": "frVsx2IglFM",
+      "title": "【今季最強の寒気襲来】 西日本の平野部でも雪の可能性",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-24T21:34:40+09:00"
+    },
+    {
+      "id": "9aBltR9pxT8",
+      "title": "【今季最強寒気】26日(土)は関東でも雪の可能性  雪雲が発達",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-24T19:48:05+09:00"
+    },
+    {
+      "id": "TDp3ezPQN5c",
+      "title": "【25日クリスマスの天気】広く雨に　北日本は夜から大雪に警戒",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-24T18:09:27+09:00"
+    },
+    {
       "id": "x6xSJUThDDI",
       "title": "【荒天警戒】週末以降は強い寒気とJPCZの影響で北日本や北陸は大雪と暴風 西日本日本海側も雪 年末の帰省ラッシュへの影響懸念",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-24T14:25:34+09:00"
-    },
-    {
-      "id": "COgOCEkPH58",
-      "title": "【満月見える？】クリスマスイブに今年最も大きく見えるスーパームーン 今夜の天気は？",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-24T09:32:53+09:00"
-    },
-    {
-      "id": "p7SSQN3-gb0",
-      "title": "【雨情報】関東は天気回復も西日本は下り坂 今日12月24日(木)の雨雲予想と傘が必要な時間帯",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-24T07:09:14+09:00"
-    },
-    {
-      "id": "QP_YSzi2HGw",
-      "title": "【今シーズン最強寒気】週末は日本海側で大雪のおそれ 西日本や近畿でも雪に",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-23T22:11:14+09:00"
-    },
-    {
-      "id": "axs8B0lIlnw",
-      "title": "【寒気流入】週末は全国で気温が急降下 26日・27日は東京や大阪でも最高気温1桁台に",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-23T18:56:43+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-24T16:51:20+09:00"
+  "archives_checked_at": "2026-12-25T00:09:05+09:00"
 }
