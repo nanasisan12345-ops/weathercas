@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T00:09:05+09:00",
+  "checked_at": "2026-12-25T05:36:18+09:00",
   "state": "listed",
   "video": {
-    "id": "SnVRZCJ3vGY",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月24日(木)23:00〜／クリスマスは全国的に雨や雪　気温急降下で気温差に注意〈ウェザーニュースLiVE〉",
+    "id": "4RG2GGCikXY",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月25日(金) ／クリスマスは全国的に雨や雪　気温急降下で気温差に注意〈ウェザーニュースLiVEモーニング・佐藤剣慎／山口剛央〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-23T23:46:40+09:00"
+    "published_at": "2026-12-24T01:23:16+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
@@ -42,5 +42,5 @@
       "published_at": "2026-12-24T14:25:34+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-25T00:09:05+09:00"
+  "archives_checked_at": "2026-12-25T05:36:18+09:00"
 }
