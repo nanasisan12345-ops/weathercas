@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T05:00:33+09:00",
+  "checked_at": "2026-12-26T08:45:58+09:00",
   "state": "listed",
   "video": {
-    "id": "3dZA3MVhjEg",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月25日(金)23:00〜／〈ウェザーニュースLiVE〉",
+    "id": "xpmk0azdIqc",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月26日(土) ／日本海側は大雪や吹雪に警戒　全国的に極寒〈ウェザーニュースLiVEサンシャイン・魚住茉由／山口剛央〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-24T23:17:14+09:00"
+    "published_at": "2026-12-25T11:27:25+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "NCo-8KxhOa8",
+      "title": "【帰省前に必ず確認】今季一番の強い寒気がピーク/高速道路の積雪リスクと大雪・吹雪のピークを解説",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-26T07:00:13+09:00"
+    },
     {
       "id": "VecrT5bLe_M",
       "title": "【大雪情報】26日・27日は強い寒気の影響で西日本も積雪の可能性 山沿いは50cm以上の予想も",
@@ -34,13 +40,7 @@
       "title": "【検証】関東の雪予測は当てられたのか？AI気象モデルの課題は「データ不足」",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-25T16:08:54+09:00"
-    },
-    {
-      "id": "6pN1DnxSjtc",
-      "title": "【大雪警戒】今季最も強い寒気 週末はJPCZ発生で雪雲発達 西日本でも積雪",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-25T14:17:43+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-26T05:00:33+09:00"
+  "archives_checked_at": "2026-12-26T08:45:58+09:00"
 }
