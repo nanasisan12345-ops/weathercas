@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T23:30:09+09:00",
+  "checked_at": "2026-12-26T05:00:33+09:00",
   "state": "listed",
   "video": {
     "id": "3dZA3MVhjEg",
@@ -11,6 +11,12 @@
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "VecrT5bLe_M",
+      "title": "【大雪情報】26日・27日は強い寒気の影響で西日本も積雪の可能性 山沿いは50cm以上の予想も",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-25T23:49:40+09:00"
+    },
     {
       "id": "-T-aRlGeIRY",
       "title": "【雪情報】関東南部でも局地的に雪雲発達の可能性",
@@ -34,13 +40,7 @@
       "title": "【大雪警戒】今季最も強い寒気 週末はJPCZ発生で雪雲発達 西日本でも積雪",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-25T14:17:43+09:00"
-    },
-    {
-      "id": "d0hkHrNyDQg",
-      "title": "【年末年始の交通予測】26日(土)は今冬一番の寒気 大雪で高速道路・鉄道・飛行機の帰省に影響大／年始も北日本など影響の可能性",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-25T12:30:58+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-25T23:30:09+09:00"
+  "archives_checked_at": "2026-12-26T05:00:33+09:00"
 }
