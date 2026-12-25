@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T09:41:24+09:00",
+  "checked_at": "2026-12-25T15:57:39+09:00",
   "state": "listed",
   "video": {
-    "id": "jnCCDDDRaMM",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月25日(金) ／クリスマスは全国的に雨や雪　気温急降下で気温差に注意〈ウェザーニュースLiVEサンシャイン・松本真央／山口剛央〉",
+    "id": "46FVn7HRjgw",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月25日(金)／今夜から風の強まりに注意　明日は強い気圧配置に〈ウェザーニュースLiVEアフタヌーン・駒木結衣／宇野沢達也〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-24T03:44:37+09:00"
+    "published_at": "2026-12-24T09:11:24+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "6pN1DnxSjtc",
+      "title": "【大雪警戒】今季最も強い寒気 週末はJPCZ発生で雪雲発達 西日本でも積雪",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-25T14:17:43+09:00"
+    },
+    {
+      "id": "d0hkHrNyDQg",
+      "title": "【年末年始の交通予測】26日(土)は今冬一番の寒気 大雪で高速道路・鉄道・飛行機の帰省に影響大／年始も北日本など影響の可能性",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-25T12:30:58+09:00"
+    },
     {
       "id": "qjhjvavFjpU",
       "title": "【気温解説】朝から気温ほぼ上がらず 昼間の寒さ厳しいクリスマス当日に",
@@ -28,19 +40,7 @@
       "title": "【クリスマスの天気】全国的に雨や雪　 北日本は積雪増加や大雪に警戒",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-25T07:39:55+09:00"
-    },
-    {
-      "id": "kmCfVOT4sLE",
-      "title": "【2026年末年始の渋滞予測】通常より通過に約120分多くかかる高速道路渋滞も〈NEXCO中日本情報〉",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-24T22:16:29+09:00"
-    },
-    {
-      "id": "frVsx2IglFM",
-      "title": "【今季最強の寒気襲来】 西日本の平野部でも雪の可能性",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-24T21:34:40+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-25T09:41:24+09:00"
+  "archives_checked_at": "2026-12-25T15:57:39+09:00"
 }
