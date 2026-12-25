@@ -3735,6 +3735,15 @@
       "forecaster_name": "宇野沢達也",
       "video_id": "46FVn7HRjgw",
       "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-25",
+      "slot_start_jst": "23:00",
+      "program": "【ライブ】最新天気ニュース・地震情報 2026年12月25日(金)23:00〜／〈ウェザーニュースLiVE〉",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "3dZA3MVhjEg",
+      "reference_url": null
     }
   ]
 }

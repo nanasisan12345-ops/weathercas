@@ -1,16 +1,34 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T15:57:39+09:00",
+  "checked_at": "2026-12-25T23:30:09+09:00",
   "state": "listed",
   "video": {
-    "id": "46FVn7HRjgw",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月25日(金)／今夜から風の強まりに注意　明日は強い気圧配置に〈ウェザーニュースLiVEアフタヌーン・駒木結衣／宇野沢達也〉",
+    "id": "3dZA3MVhjEg",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月25日(金)23:00〜／〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-24T09:11:24+09:00"
+    "published_at": "2026-12-24T23:17:14+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "-T-aRlGeIRY",
+      "title": "【雪情報】関東南部でも局地的に雪雲発達の可能性",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-25T20:33:29+09:00"
+    },
+    {
+      "id": "i35U5nrmyz8",
+      "title": "【雪情報】12月25日〜26日の北日本天気 北海道は暴風雪や視界不良に注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-25T17:52:15+09:00"
+    },
+    {
+      "id": "SwGYuxNgPgQ",
+      "title": "【検証】関東の雪予測は当てられたのか？AI気象モデルの課題は「データ不足」",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-25T16:08:54+09:00"
+    },
     {
       "id": "6pN1DnxSjtc",
       "title": "【大雪警戒】今季最も強い寒気 週末はJPCZ発生で雪雲発達 西日本でも積雪",
@@ -22,25 +40,7 @@
       "title": "【年末年始の交通予測】26日(土)は今冬一番の寒気 大雪で高速道路・鉄道・飛行機の帰省に影響大／年始も北日本など影響の可能性",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-25T12:30:58+09:00"
-    },
-    {
-      "id": "qjhjvavFjpU",
-      "title": "【気温解説】朝から気温ほぼ上がらず 昼間の寒さ厳しいクリスマス当日に",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-25T09:39:49+09:00"
-    },
-    {
-      "id": "hDN6LLEBsg8",
-      "title": "【地震解説】東京都千代田区で最大震度3 震源は神奈川県東部で深さ約100kmの地震 周辺の地震活動の特徴は",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-25T08:41:22+09:00"
-    },
-    {
-      "id": "Z7yTcRknKf8",
-      "title": "【クリスマスの天気】全国的に雨や雪　 北日本は積雪増加や大雪に警戒",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-25T07:39:55+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-25T15:57:39+09:00"
+  "archives_checked_at": "2026-12-25T23:30:09+09:00"
 }
