@@ -1,16 +1,34 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T05:36:18+09:00",
+  "checked_at": "2026-12-25T09:41:24+09:00",
   "state": "listed",
   "video": {
-    "id": "4RG2GGCikXY",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月25日(金) ／クリスマスは全国的に雨や雪　気温急降下で気温差に注意〈ウェザーニュースLiVEモーニング・佐藤剣慎／山口剛央〉",
+    "id": "jnCCDDDRaMM",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月25日(金) ／クリスマスは全国的に雨や雪　気温急降下で気温差に注意〈ウェザーニュースLiVEサンシャイン・松本真央／山口剛央〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-24T01:23:16+09:00"
+    "published_at": "2026-12-24T03:44:37+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "qjhjvavFjpU",
+      "title": "【気温解説】朝から気温ほぼ上がらず 昼間の寒さ厳しいクリスマス当日に",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-25T09:39:49+09:00"
+    },
+    {
+      "id": "hDN6LLEBsg8",
+      "title": "【地震解説】東京都千代田区で最大震度3 震源は神奈川県東部で深さ約100kmの地震 周辺の地震活動の特徴は",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-25T08:41:22+09:00"
+    },
+    {
+      "id": "Z7yTcRknKf8",
+      "title": "【クリスマスの天気】全国的に雨や雪　 北日本は積雪増加や大雪に警戒",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-25T07:39:55+09:00"
+    },
     {
       "id": "kmCfVOT4sLE",
       "title": "【2026年末年始の渋滞予測】通常より通過に約120分多くかかる高速道路渋滞も〈NEXCO中日本情報〉",
@@ -22,25 +40,7 @@
       "title": "【今季最強の寒気襲来】 西日本の平野部でも雪の可能性",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-24T21:34:40+09:00"
-    },
-    {
-      "id": "9aBltR9pxT8",
-      "title": "【今季最強寒気】26日(土)は関東でも雪の可能性  雪雲が発達",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-24T19:48:05+09:00"
-    },
-    {
-      "id": "TDp3ezPQN5c",
-      "title": "【25日クリスマスの天気】広く雨に　北日本は夜から大雪に警戒",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-24T18:09:27+09:00"
-    },
-    {
-      "id": "x6xSJUThDDI",
-      "title": "【荒天警戒】週末以降は強い寒気とJPCZの影響で北日本や北陸は大雪と暴風 西日本日本海側も雪 年末の帰省ラッシュへの影響懸念",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-24T14:25:34+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-25T05:36:18+09:00"
+  "archives_checked_at": "2026-12-25T09:41:24+09:00"
 }
