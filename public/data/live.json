@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-27T01:33:41+09:00",
+  "checked_at": "2026-12-27T05:24:07+09:00",
   "state": "listed",
   "video": {
-    "id": "fepJJOraoiw",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月26日(土)23:00〜／日本海側は大雪や吹雪に警戒〈ウェザーニュースLiVE〉",
+    "id": "mOT3QoeBGu8",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月27日(日) ／近畿北部や山陰の雪は次第に弱まる 北陸は大雪に注意〈ウェザーニュースLiVEモーニング・魚住茉由／山口剛央〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-25T15:47:09+09:00"
+    "published_at": "2026-12-26T08:22:58+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
@@ -42,5 +42,5 @@
       "published_at": "2026-12-26T13:16:30+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-27T01:33:41+09:00"
+  "archives_checked_at": "2026-12-27T05:24:07+09:00"
 }
