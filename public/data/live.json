@@ -1,16 +1,34 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T19:28:09+09:00",
+  "checked_at": "2026-12-27T01:33:41+09:00",
   "state": "listed",
   "video": {
-    "id": "cfopxl6HZ3E",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月26日(土) ／日本海側は大雪や吹雪に警戒　全国的に極寒〈ウェザーニュースLiVEイブニング・青原桃香／内藤邦裕〉",
+    "id": "fepJJOraoiw",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月26日(土)23:00〜／日本海側は大雪や吹雪に警戒〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-25T16:22:06+09:00"
+    "published_at": "2026-12-25T15:47:09+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "3RbWUjoomDk",
+      "title": "【有馬記念2026・気象予報士解説】良馬場でも走りにくい？＆低温は波乱の予感？ 中山競馬場の天気・馬場状態と極寒対策",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-26T23:58:51+09:00"
+    },
+    {
+      "id": "KKl9SLl-oBo",
+      "title": "【大雪情報】兵庫県北部でさらに30cm超　JPCZの東進＆低気圧発生で関ヶ原・岐阜・北陸西部もドカ雪警戒",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-26T21:33:36+09:00"
+    },
+    {
+      "id": "o4YvtthTB5w",
+      "title": "【年末年始の天気】大晦日〜元日は全国的に大荒れ　低気圧が急発達＆暴風雨・湿った大雪に警戒",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-26T20:11:55+09:00"
+    },
     {
       "id": "YRhoVIBExVo",
       "title": "【大雪警戒】鳥取・兵庫北部でさらに30〜40cm　JPCZ上の低気圧発生で明日は北陸・岐阜でも50cm超の恐れ",
@@ -22,25 +40,7 @@
       "title": "【北海道大雪・暴風雪】札幌中心部でホワイトアウト＆車のスタック多発 今夜にかけての雪・風の見通し",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-26T13:16:30+09:00"
-    },
-    {
-      "id": "Yn0p8-jlh_8",
-      "title": "【関東の雪】横浜や埼玉で雪・みぞれ報告＜都心は積もる？＞今夜の路面凍結に厳重注意",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-26T13:02:33+09:00"
-    },
-    {
-      "id": "NOzeNVmK9uA",
-      "title": "【極寒】ひと冬にそうない強い寒気が襲来 東京も夜は2〜3℃まで急低下 2026年12月26日(土) 8:00更新",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-26T08:50:33+09:00"
-    },
-    {
-      "id": "NCo-8KxhOa8",
-      "title": "【帰省前に必ず確認】今季一番の強い寒気がピーク/高速道路の積雪リスクと大雪・吹雪のピークを解説",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-26T07:00:13+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-26T19:28:09+09:00"
+  "archives_checked_at": "2026-12-27T01:33:41+09:00"
 }
