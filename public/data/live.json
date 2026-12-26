@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T08:45:58+09:00",
+  "checked_at": "2026-12-26T12:25:38+09:00",
   "state": "listed",
   "video": {
-    "id": "xpmk0azdIqc",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月26日(土) ／日本海側は大雪や吹雪に警戒　全国的に極寒〈ウェザーニュースLiVEサンシャイン・魚住茉由／山口剛央〉",
+    "id": "3R6wV6clua0",
+    "title": "】最新天気ニュース・地震情報 2026年12月26日(土) ／今季一番の寒気/日本海側は大雪に警戒〈ウェザーニュースLiVEコーヒータイム・駒木結衣／山口剛央〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-25T11:27:25+09:00"
+    "published_at": "2026-12-25T10:28:27+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "NOzeNVmK9uA",
+      "title": "【極寒】ひと冬にそうない強い寒気が襲来 東京も夜は2〜3℃まで急低下 2026年12月26日(土) 8:00更新",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-26T08:50:33+09:00"
+    },
     {
       "id": "NCo-8KxhOa8",
       "title": "【帰省前に必ず確認】今季一番の強い寒気がピーク/高速道路の積雪リスクと大雪・吹雪のピークを解説",
@@ -34,13 +40,7 @@
       "title": "【雪情報】12月25日〜26日の北日本天気 北海道は暴風雪や視界不良に注意",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-25T17:52:15+09:00"
-    },
-    {
-      "id": "SwGYuxNgPgQ",
-      "title": "【検証】関東の雪予測は当てられたのか？AI気象モデルの課題は「データ不足」",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-25T16:08:54+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-26T08:45:58+09:00"
+  "archives_checked_at": "2026-12-26T12:25:38+09:00"
 }
