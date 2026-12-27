@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-27T08:52:20+09:00",
+  "checked_at": "2026-12-27T11:54:45+09:00",
   "state": "listed",
   "video": {
-    "id": "DKcgmlpL6bs",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月27日(日) ／北陸や北日本は雪続く　太平洋側は晴れても寒い〈ウェザーニュースLiVEサンシャイン・松本真央／山口剛央〉",
+    "id": "NdrbJepdWWs",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月27日(日) ／北陸や北日本は雪続く　太平洋側は晴れても寒い〈ウェザーニュースLiVEコーヒータイム・青原桃香／山口剛央〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-26T07:08:55+09:00"
+    "published_at": "2026-12-26T09:36:06+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "vMTRMAmrArw",
+      "title": "【北海道】陸別で−32.1℃　なぜ道東の内陸はここまで冷え込む？",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-27T09:05:43+09:00"
+    },
     {
       "id": "pb7GQoBXS6c",
       "title": "【雪情報】日本海側は雪が続く 北陸では大雪のおそれ",
@@ -34,13 +40,7 @@
       "title": "【年末年始の天気】大晦日〜元日は全国的に大荒れ　低気圧が急発達＆暴風雨・湿った大雪に警戒",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-26T20:11:55+09:00"
-    },
-    {
-      "id": "YRhoVIBExVo",
-      "title": "【大雪警戒】鳥取・兵庫北部でさらに30〜40cm　JPCZ上の低気圧発生で明日は北陸・岐阜でも50cm超の恐れ",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-26T17:02:46+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-27T08:52:20+09:00"
+  "archives_checked_at": "2026-12-27T11:54:45+09:00"
 }
