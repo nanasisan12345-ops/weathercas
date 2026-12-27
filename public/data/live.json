@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-28T01:40:14+09:00",
+  "checked_at": "2026-12-28T05:59:23+09:00",
   "state": "listed",
   "video": {
-    "id": "MiSxec1GBy4",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月27日(日)23:00〜／〈ウェザーニュースLiVE〉",
+    "id": "RkXDIperc-0",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月28日(月) ／日本海側は雪や雨 太平洋側は晴れても寒い〈ウェザーニュースLiVEモーニング・松本真央／有賀哲夫〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-26T15:51:34+09:00"
+    "published_at": "2026-12-27T01:43:51+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
@@ -42,5 +42,5 @@
       "published_at": "2026-12-27T13:12:15+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-28T01:40:14+09:00"
+  "archives_checked_at": "2026-12-28T05:59:23+09:00"
 }
