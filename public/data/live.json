@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-28T05:59:23+09:00",
+  "checked_at": "2026-12-28T09:37:46+09:00",
   "state": "listed",
   "video": {
-    "id": "RkXDIperc-0",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月28日(月) ／日本海側は雪や雨 太平洋側は晴れても寒い〈ウェザーニュースLiVEモーニング・松本真央／有賀哲夫〉",
+    "id": "9X6Ejo2DAPM",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月28日(月) ／日本海側は雪や雨 太平洋側は晴れても寒い〈ウェザーニュースLiVEサンシャイン・白井ゆかり／有賀哲夫〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-27T01:43:51+09:00"
+    "published_at": "2026-12-27T05:33:31+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "3qJ-OtgAweU",
+      "title": "【雨雪情報】日本海側は今日も雨や雪 午後からの「雪→雨→雪」の変化に注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-28T06:46:37+09:00"
+    },
     {
       "id": "YwF-XY5P0-I",
       "title": "【爆弾低気圧】24時間で40hPa急発達・年越しの大晦日〜元日は全国的に最大瞬間風速30〜40mの暴風・大荒れに厳重警戒",
@@ -34,13 +40,7 @@
       "title": "【週刊地震情報】神奈川県東部と千葉県東方沖で同じM4.3／震源の深さに違い",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-27T14:52:10+09:00"
-    },
-    {
-      "id": "Gf-42PYEmUI",
-      "title": "【年末年始の天気】日本海側を中心に雪や大雪のおそれ 大晦日から強い冬型へ",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-27T13:12:15+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-28T05:59:23+09:00"
+  "archives_checked_at": "2026-12-28T09:37:46+09:00"
 }
