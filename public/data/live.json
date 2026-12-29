@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-29T10:27:52+09:00",
+  "checked_at": "2026-12-29T17:39:30+09:00",
   "state": "listed",
   "video": {
-    "id": "aZbtgEtSfbo",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月29日(火) ／日本海側は雪や雨　関東以西は日差し届く〈ウェザーニュースLiVEサンシャイン・田辺真南葉／飯島栄一〉",
+    "id": "BGZlM-9gMgI",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月29日(火) ／日本海側は雪や雨が続く　今夜も雪の強まりに注意を〈ウェザーニュースLiVEイブニング・山岸愛梨／宇野沢達也〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-28T05:39:30+09:00"
+    "published_at": "2026-12-28T16:17:23+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "b65GMZahh5o",
+      "title": "【年始の天気】年始は荒れた天気に  Uターンラッシュの交通機関に影響も",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-29T16:56:02+09:00"
+    },
+    {
+      "id": "Eyc-lCJNA4Y",
+      "title": "【週間天気】大晦日から元日は荒天に警戒　関東の初日の出は見られる？（12月29日昼）",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-29T13:18:28+09:00"
+    },
     {
       "id": "0jccd5arPrA",
       "title": "【雪情報】北陸・東北南部は強い雨や雪に注意 JPCZ上の低気圧で雷・あられの可能性",
@@ -28,19 +40,7 @@
       "title": "【お正月天気】元日の東京が季節外れの16℃!? 翌日は一桁に急降下で寒暖差に注意",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-28T19:01:31+09:00"
-    },
-    {
-      "id": "DMkR4YsfkoQ",
-      "title": "【明日】北陸は雷あられ突風に注意　岐阜飛騨や長野県北部でも短時間に強く降る雪に注意",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-28T16:30:04+09:00"
-    },
-    {
-      "id": "NL_fBFNsuRM",
-      "title": "【年越しは荒天警戒】爆弾低気圧が通過 広範囲で暴風に 年始は強い冬型でUターンに影響のおそれ",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-28T14:04:24+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-29T10:27:52+09:00"
+  "archives_checked_at": "2026-12-29T17:39:30+09:00"
 }
