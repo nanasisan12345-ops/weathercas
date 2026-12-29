@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-30T01:45:52+09:00",
+  "checked_at": "2026-12-30T07:27:38+09:00",
   "state": "listed",
   "video": {
-    "id": "PzYEBBvJuWE",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月29日(火)23:00〜／大晦日〜元日は全国的に荒天〈ウェザーニュースLiVE〉",
+    "id": "zgY5r_85-x8",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月30日(水) ／関東から九州は穏やかな空　日本海側の天気も回復へ〈ウェザーニュースLiVEモーニング・田辺真南葉／飯島栄一〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-28T14:15:44+09:00"
+    "published_at": "2026-12-29T00:29:33+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "8dgFuNiGuYg",
+      "title": "【雪情報】北日本・北陸は積雪増加や吹雪に注意　北海道では平地でも10cm超の可能性",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-30T06:59:34+09:00"
+    },
     {
       "id": "uRTLmcfQdHs",
       "title": "【気象解説】なぜ年越しは荒天に？　発達する爆弾低気圧のメカニズムとは",
@@ -34,13 +40,7 @@
       "title": "【週間天気】大晦日から元日は荒天に警戒　関東の初日の出は見られる？（12月29日昼）",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-29T13:18:28+09:00"
-    },
-    {
-      "id": "0jccd5arPrA",
-      "title": "【雪情報】北陸・東北南部は強い雨や雪に注意 JPCZ上の低気圧で雷・あられの可能性",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-29T07:12:41+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-30T01:45:52+09:00"
+  "archives_checked_at": "2026-12-30T07:27:38+09:00"
 }
