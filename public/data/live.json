@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-29T17:39:30+09:00",
+  "checked_at": "2026-12-30T01:45:52+09:00",
   "state": "listed",
   "video": {
-    "id": "BGZlM-9gMgI",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月29日(火) ／日本海側は雪や雨が続く　今夜も雪の強まりに注意を〈ウェザーニュースLiVEイブニング・山岸愛梨／宇野沢達也〉",
+    "id": "PzYEBBvJuWE",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月29日(火)23:00〜／大晦日〜元日は全国的に荒天〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-28T16:17:23+09:00"
+    "published_at": "2026-12-28T14:15:44+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "uRTLmcfQdHs",
+      "title": "【気象解説】なぜ年越しは荒天に？　発達する爆弾低気圧のメカニズムとは",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-29T23:19:34+09:00"
+    },
+    {
+      "id": "HZs-YOuNLoI",
+      "title": "【寒暖差に注意】関東は暖かな元日　東京14℃で3月中旬並み　なぜ関東だけ暖かいのか？",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-29T19:53:11+09:00"
+    },
     {
       "id": "b65GMZahh5o",
       "title": "【年始の天気】年始は荒れた天気に  Uターンラッシュの交通機関に影響も",
@@ -28,19 +40,7 @@
       "title": "【雪情報】北陸・東北南部は強い雨や雪に注意 JPCZ上の低気圧で雷・あられの可能性",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-29T07:12:41+09:00"
-    },
-    {
-      "id": "SIMK7ZWztuU",
-      "title": "【年末年始の天気】急速に発達する「爆弾低気圧」で全国的に荒天／元日は全国で強風・暴風に警戒",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-28T23:21:58+09:00"
-    },
-    {
-      "id": "g_w4kNEMtXE",
-      "title": "【お正月天気】元日の東京が季節外れの16℃!? 翌日は一桁に急降下で寒暖差に注意",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-28T19:01:31+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-29T17:39:30+09:00"
+  "archives_checked_at": "2026-12-30T01:45:52+09:00"
 }

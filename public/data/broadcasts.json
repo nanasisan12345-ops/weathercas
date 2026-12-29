@@ -3981,6 +3981,15 @@
     },
     {
       "date_jst": "2026-12-29",
+      "slot_start_jst": "05:00",
+      "program": "モーニング",
+      "caster_name": "魚住茉由",
+      "forecaster_name": "飯島栄一",
+      "video_id": "h8Ttb9moZqU",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-29&TO=2026-12-29"
+    },
+    {
+      "date_jst": "2026-12-29",
       "slot_start_jst": "08:00",
       "program": "サンシャイン",
       "caster_name": "田辺真南葉",
@@ -3990,12 +3999,57 @@
     },
     {
       "date_jst": "2026-12-29",
+      "slot_start_jst": "11:00",
+      "program": "コーヒータイム",
+      "caster_name": "佐藤剣慎",
+      "forecaster_name": "飯島栄一",
+      "video_id": "Yr-AlpGV8G8",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-29&TO=2026-12-29"
+    },
+    {
+      "date_jst": "2026-12-29",
+      "slot_start_jst": "14:00",
+      "program": "アフタヌーン",
+      "caster_name": "駒木結衣",
+      "forecaster_name": "宇野沢達也",
+      "video_id": "Pmh8Kbp78Qk",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-29&TO=2026-12-29"
+    },
+    {
+      "date_jst": "2026-12-29",
       "slot_start_jst": "17:00",
       "program": "イブニング",
       "caster_name": "山岸愛梨",
       "forecaster_name": "宇野沢達也",
       "video_id": "BGZlM-9gMgI",
       "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-29",
+      "slot_start_jst": "20:00",
+      "program": "ムーン",
+      "caster_name": "小林李衣奈",
+      "forecaster_name": "宇野沢達也",
+      "video_id": "oW1Lnn9Luus",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-29&TO=2026-12-29"
+    },
+    {
+      "date_jst": "2026-12-29",
+      "slot_start_jst": "23:00",
+      "program": "【ライブ】最新天気ニュース・地震情報 2026年12月29日(火)23:00〜／大晦日〜元日は全国的に荒天〈ウェザーニュースLiVE〉",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "PzYEBBvJuWE",
+      "reference_url": null
+    },
+    {
+      "date_jst": "2026-12-29",
+      "slot_start_jst": null,
+      "program": "【絶品ちゃんこ鍋】出羽海部屋直伝の味を実食！小川・松本キャスターのダイショー鍋パーティー〈ダイショー×ウェザーニュース〉",
+      "caster_name": null,
+      "forecaster_name": null,
+      "video_id": "b4TfTcpSa6I",
+      "reference_url": "https://minorin.jp/wnl/caster.cgi?FROM=2026-12-29&TO=2026-12-29"
     }
   ]
 }
