@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-30T07:27:38+09:00",
+  "checked_at": "2026-12-30T11:53:12+09:00",
   "state": "listed",
   "video": {
-    "id": "zgY5r_85-x8",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月30日(水) ／関東から九州は穏やかな空　日本海側の天気も回復へ〈ウェザーニュースLiVEモーニング・田辺真南葉／飯島栄一〉",
+    "id": "qfoeT-LoThY",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月30日(水) ／関東から九州は穏やかな空　日本海側の天気も回復へ〈ウェザーニュースLiVEコーヒータイム・魚住茉由／飯島栄一〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-29T00:29:33+09:00"
+    "published_at": "2026-12-29T07:44:19+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
@@ -42,5 +42,5 @@
       "published_at": "2026-12-29T13:18:28+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-30T07:27:38+09:00"
+  "archives_checked_at": "2026-12-30T11:53:12+09:00"
 }
