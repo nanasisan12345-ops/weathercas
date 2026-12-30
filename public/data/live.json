@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T02:27:21+09:00",
+  "checked_at": "2026-12-31T07:52:13+09:00",
   "state": "listed",
   "video": {
-    "id": "Wb3NNKmvRDA",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月30日(水)23:00〜／〈ウェザーニュースLiVE〉",
+    "id": "Q5bJIVKyEU0",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月31日(木) ／大晦日は広く本降りの雨 北海道は湿った雪に注意〈ウェザーニュースLiVEモーニング・佐藤剣慎／有賀哲夫〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-29T15:59:40+09:00"
+    "published_at": "2026-12-30T00:54:24+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "erjpHRBZ4N4",
+      "title": "【大晦日の天気】西・東日本は強い雨に注意 年越し・初詣の外出は雨具を",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-31T07:15:37+09:00"
+    },
     {
       "id": "9qDCTSQhvuQ",
       "title": "【年末年始の交通影響予測】年明けUターンラッシュは北日本で影響大のおそれ",
@@ -34,13 +40,7 @@
       "title": "【元日の天気】2027年1月1日は日本海側で大雪や吹雪に警戒／低気圧が急発達する予想",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-30T17:22:28+09:00"
-    },
-    {
-      "id": "PQk6UmY9JEw",
-      "title": "【2027年天気大予想】スーパーエルニーニョで過去最高の気温に？大雨や台風はどうなる？",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-30T17:00:28+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-31T02:27:21+09:00"
+  "archives_checked_at": "2026-12-31T07:52:13+09:00"
 }
