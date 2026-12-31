@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T12:09:38+09:00",
+  "checked_at": "2026-12-31T19:40:12+09:00",
   "state": "listed",
   "video": {
-    "id": "XmZHs1vKeWo",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月31日(木) ／大晦日は広く本降りの雨　北海道は湿った雪に注意〈ウェザーニュースLiVEコーヒータイム・魚住茉由／有賀哲夫〉",
+    "id": "yluvnuzshFM",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月31日(木) ／雨雲は東海や関東に広がる　北海道は局地的に強い雪〈ウェザーニュースLiVEイブニング・戸北美月／山口剛央〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-30T09:23:00+09:00"
+    "published_at": "2026-12-30T16:09:54+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "uGhmKlOCzqI",
+      "title": "【元日は大荒れ警戒】日本海側で暴風雪・吹雪に警戒　交通機関への影響注意",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-31T16:34:22+09:00"
+    },
+    {
+      "id": "FPjNvYxxLDE",
+      "title": "【お正月の注意】お餅がのどに詰まったら？予防のポイントと正しい対処法を解説",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-31T12:56:14+09:00"
+    },
     {
       "id": "erjpHRBZ4N4",
       "title": "【大晦日の天気】西・東日本は強い雨に注意 年越し・初詣の外出は雨具を",
@@ -28,19 +40,7 @@
       "title": "【複数の低気圧接近】大晦日は広く本降りの雨 関東など東日本も夜は雨が強まる予想",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-30T21:47:33+09:00"
-    },
-    {
-      "id": "ZyqhVTPF0Y4",
-      "title": "【53年ぶり】青森県津軽北部で震度4の地震発生 八甲田山付近で地震780回超も火山活動の兆候は？",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-30T19:40:38+09:00"
-    },
-    {
-      "id": "zmwc2RglIqc",
-      "title": "【元日の天気】2027年1月1日は日本海側で大雪や吹雪に警戒／低気圧が急発達する予想",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-30T17:22:28+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-31T12:09:38+09:00"
+  "archives_checked_at": "2026-12-31T19:40:12+09:00"
 }
