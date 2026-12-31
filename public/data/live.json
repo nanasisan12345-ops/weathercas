@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-01T03:09:20+09:00",
+  "checked_at": "2027-01-01T08:28:28+09:00",
   "state": "listed",
   "video": {
-    "id": "dvIMfbOgMgA",
-    "title": "【ライブ】最新天気ニュース・地震情報 2027年1月1日(金)0:00〜／元日は全国的に荒天　日本海側は大雪や吹雪に警戒〈ウェザーニュースLiVE〉",
+    "id": "uxhmYQWmUyc",
+    "title": "【ライブ】最新天気ニュース・地震情報 2027年1月1日(金)／元日の天気予報　関東は季節外れの暖かさ　日本海側は強まる雪に警戒〈ウェザーニュースLiVEサンシャイン・田辺真南葉／有賀哲夫〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-30T21:19:44+09:00"
+    "published_at": "2026-12-31T04:27:13+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "8CS3KDkGBiU",
+      "title": "【元旦の天気】日本海側は大雪や吹雪に警戒　次第に冬型の気圧配置が強まる",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2027-01-01T07:19:04+09:00"
+    },
     {
       "id": "aAtyY06CNVo",
       "title": "【週間天気】元日から強い冬型で大雪警戒  三が日は風強くUターンラッシュに影響も",
@@ -34,13 +40,7 @@
       "title": "【大晦日の天気】西・東日本は強い雨に注意 年越し・初詣の外出は雨具を",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-31T07:15:37+09:00"
-    },
-    {
-      "id": "9qDCTSQhvuQ",
-      "title": "【年末年始の交通影響予測】年明けUターンラッシュは北日本で影響大のおそれ",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-30T22:55:45+09:00"
     }
   ],
-  "archives_checked_at": "2027-01-01T03:09:20+09:00"
+  "archives_checked_at": "2027-01-01T08:28:28+09:00"
 }
