@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T19:40:12+09:00",
+  "checked_at": "2027-01-01T03:09:20+09:00",
   "state": "listed",
   "video": {
-    "id": "yluvnuzshFM",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月31日(木) ／雨雲は東海や関東に広がる　北海道は局地的に強い雪〈ウェザーニュースLiVEイブニング・戸北美月／山口剛央〉",
+    "id": "dvIMfbOgMgA",
+    "title": "【ライブ】最新天気ニュース・地震情報 2027年1月1日(金)0:00〜／元日は全国的に荒天　日本海側は大雪や吹雪に警戒〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-30T16:09:54+09:00"
+    "published_at": "2026-12-30T21:19:44+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "aAtyY06CNVo",
+      "title": "【週間天気】元日から強い冬型で大雪警戒  三が日は風強くUターンラッシュに影響も",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2026-12-31T19:57:21+09:00"
+    },
     {
       "id": "uGhmKlOCzqI",
       "title": "【元日は大荒れ警戒】日本海側で暴風雪・吹雪に警戒　交通機関への影響注意",
@@ -34,13 +40,7 @@
       "title": "【年末年始の交通影響予測】年明けUターンラッシュは北日本で影響大のおそれ",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-30T22:55:45+09:00"
-    },
-    {
-      "id": "HbWYbrYtwMg",
-      "title": "【複数の低気圧接近】大晦日は広く本降りの雨 関東など東日本も夜は雨が強まる予想",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-30T21:47:33+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-31T19:40:12+09:00"
+  "archives_checked_at": "2027-01-01T03:09:20+09:00"
 }
