@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T07:52:13+09:00",
+  "checked_at": "2026-12-31T12:09:38+09:00",
   "state": "listed",
   "video": {
-    "id": "Q5bJIVKyEU0",
-    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月31日(木) ／大晦日は広く本降りの雨 北海道は湿った雪に注意〈ウェザーニュースLiVEモーニング・佐藤剣慎／有賀哲夫〉",
+    "id": "XmZHs1vKeWo",
+    "title": "【ライブ】最新天気ニュース・地震情報 2026年12月31日(木) ／大晦日は広く本降りの雨　北海道は湿った雪に注意〈ウェザーニュースLiVEコーヒータイム・魚住茉由／有賀哲夫〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-30T00:54:24+09:00"
+    "published_at": "2026-12-30T09:23:00+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
@@ -42,5 +42,5 @@
       "published_at": "2026-12-30T17:22:28+09:00"
     }
   ],
-  "archives_checked_at": "2026-12-31T07:52:13+09:00"
+  "archives_checked_at": "2026-12-31T12:09:38+09:00"
 }
