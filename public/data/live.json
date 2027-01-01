@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-01T21:08:18+09:00",
+  "checked_at": "2027-01-02T04:45:16+09:00",
   "state": "listed",
   "video": {
-    "id": "-w-EliBKYRs",
-    "title": "【ライブ】最新天気ニュース・地震情報 2027年1月1日(金)20:00〜 ／関東は強風警戒　日本海側では明日にかけ大雪警戒〈ウェザーニュースLiVEムーン・小林李衣奈／内藤邦裕〉",
+    "id": "NIuN1qQ1hSw",
+    "title": "【ライブ】最新天気ニュース・地震情報 2027年1月1日(金)23:00〜／〈ウェザーニュースLiVE〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-31T23:35:03+09:00"
+    "published_at": "2027-01-01T00:55:17+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "bLytnuEyFq0",
+      "title": "【元日の暴風】なぜ関東で25m/s超の突風が吹き荒れたのか？天気図にない「寒冷前線」の正体",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2027-01-01T22:08:04+09:00"
+    },
     {
       "id": "CACFEss_pDw",
       "title": "【週間天気予報】上空の寒気が再び南下へ この先冬の寒さが続く〈ウェザーニュース気象予報士解説〉",
@@ -34,13 +40,7 @@
       "title": "【三が日の天気】強い冬型継続しUターンラッシュは立往生に警戒・関越道など高速道路で50cm超の新雪予想も",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2027-01-01T13:08:03+09:00"
-    },
-    {
-      "id": "wOJOfcmrMQk",
-      "title": "【元日大雪警戒】強い冬型の気圧配置で幕開け 西日本から平地でも積雪のおそれ（1月1日 最新雨雪情報）",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2027-01-01T09:30:31+09:00"
     }
   ],
-  "archives_checked_at": "2027-01-01T21:08:18+09:00"
+  "archives_checked_at": "2027-01-02T04:45:16+09:00"
 }
