@@ -74,7 +74,7 @@
         "raw_caster_id": "uozumi",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2027-01-01T08:28:28+09:00"
+        "source_checked_at": "2027-01-01T12:54:41+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -94,7 +94,7 @@
         "raw_caster_id": "fukuyoshi",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2027-01-01T08:28:28+09:00"
+        "source_checked_at": "2027-01-01T12:54:41+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -114,7 +114,7 @@
         "raw_caster_id": "ogawa",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2027-01-01T08:28:28+09:00"
+        "source_checked_at": "2027-01-01T12:54:41+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -134,7 +134,7 @@
         "raw_caster_id": "kobayashi",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2027-01-01T08:28:28+09:00"
+        "source_checked_at": "2027-01-01T12:54:41+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -154,7 +154,7 @@
         "raw_caster_id": null,
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2027-01-01T08:28:28+09:00"
+        "source_checked_at": "2027-01-01T12:54:41+09:00"
       },
       "confirmed": null,
       "status": "unverified",
@@ -174,7 +174,7 @@
         "raw_caster_id": null,
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2027-01-01T08:28:28+09:00"
+        "source_checked_at": "2027-01-01T12:54:41+09:00"
       },
       "confirmed": null,
       "status": "unverified",
@@ -194,7 +194,7 @@
         "raw_caster_id": "tanabe2025",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2027-01-01T08:28:28+09:00"
+        "source_checked_at": "2027-01-01T12:54:41+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -214,7 +214,7 @@
         "raw_caster_id": "matsumoto2025",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2027-01-01T08:28:28+09:00"
+        "source_checked_at": "2027-01-01T12:54:41+09:00"
       },
       "confirmed": null,
       "status": "scheduled",
@@ -234,7 +234,27 @@
         "raw_caster_id": "fukuyoshi",
         "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
         "source_type": "official_schedule",
-        "source_checked_at": "2027-01-01T08:28:28+09:00"
+        "source_checked_at": "2027-01-01T12:54:41+09:00"
+      },
+      "confirmed": null,
+      "status": "scheduled",
+      "youtube_video_id": null,
+      "changes": []
+    },
+    {
+      "id": "2027-01-02T14:00",
+      "date_jst": "2027-01-02",
+      "slot_start_jst": "14:00",
+      "program": "ウェザーニュースLiVE・アフタヌーン",
+      "date_basis": "rolling_schedule",
+      "role": "presenter",
+      "planned": {
+        "caster_id": "shirai",
+        "caster_name": "白井 ゆかり",
+        "raw_caster_id": "shirai",
+        "source_url": "https://site.weathernews.jp/site/live/json/timetable.json",
+        "source_type": "official_schedule",
+        "source_checked_at": "2027-01-01T12:54:41+09:00"
       },
       "confirmed": null,
       "status": "scheduled",

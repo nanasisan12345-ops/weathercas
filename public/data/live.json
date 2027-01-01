@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-01T08:28:28+09:00",
+  "checked_at": "2027-01-01T12:54:41+09:00",
   "state": "listed",
   "video": {
-    "id": "uxhmYQWmUyc",
-    "title": "【ライブ】最新天気ニュース・地震情報 2027年1月1日(金)／元日の天気予報　関東は季節外れの暖かさ　日本海側は強まる雪に警戒〈ウェザーニュースLiVEサンシャイン・田辺真南葉／有賀哲夫〉",
+    "id": "lkfUsj-7mtI",
+    "title": "【ライブ】最新天気ニュース・地震情報 2027年1月1日(金) ／元日の天気予報　関東は季節外れの暖かさ　日本海側は強まる雪に警戒〈ウェザーニュースLiVEコーヒータイム・魚住茉由／有賀哲夫〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-31T04:27:13+09:00"
+    "published_at": "2026-12-31T10:18:28+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "wOJOfcmrMQk",
+      "title": "【元日大雪警戒】強い冬型の気圧配置で幕開け 西日本から平地でも積雪のおそれ（1月1日 最新雨雪情報）",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2027-01-01T09:30:31+09:00"
+    },
     {
       "id": "8CS3KDkGBiU",
       "title": "【元旦の天気】日本海側は大雪や吹雪に警戒　次第に冬型の気圧配置が強まる",
@@ -34,13 +40,7 @@
       "title": "【お正月の注意】お餅がのどに詰まったら？予防のポイントと正しい対処法を解説",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2026-12-31T12:56:14+09:00"
-    },
-    {
-      "id": "erjpHRBZ4N4",
-      "title": "【大晦日の天気】西・東日本は強い雨に注意 年越し・初詣の外出は雨具を",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-31T07:15:37+09:00"
     }
   ],
-  "archives_checked_at": "2027-01-01T08:28:28+09:00"
+  "archives_checked_at": "2027-01-01T12:54:41+09:00"
 }
