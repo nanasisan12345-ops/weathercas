@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-01T12:54:41+09:00",
+  "checked_at": "2027-01-01T21:08:18+09:00",
   "state": "listed",
   "video": {
-    "id": "lkfUsj-7mtI",
-    "title": "【ライブ】最新天気ニュース・地震情報 2027年1月1日(金) ／元日の天気予報　関東は季節外れの暖かさ　日本海側は強まる雪に警戒〈ウェザーニュースLiVEコーヒータイム・魚住茉由／有賀哲夫〉",
+    "id": "-w-EliBKYRs",
+    "title": "【ライブ】最新天気ニュース・地震情報 2027年1月1日(金)20:00〜 ／関東は強風警戒　日本海側では明日にかけ大雪警戒〈ウェザーニュースLiVEムーン・小林李衣奈／内藤邦裕〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2026-12-31T10:18:28+09:00"
+    "published_at": "2026-12-31T23:35:03+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
     {
+      "id": "CACFEss_pDw",
+      "title": "【週間天気予報】上空の寒気が再び南下へ この先冬の寒さが続く〈ウェザーニュース気象予報士解説〉",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2027-01-01T20:51:09+09:00"
+    },
+    {
+      "id": "1g0SqSLN4fM",
+      "title": "【Uターン直撃】高速道路の通行止め・鉄道の遅れに注意／日本海側を中心に大雪・暴風雪に警戒",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2027-01-01T16:11:51+09:00"
+    },
+    {
+      "id": "k8wT3JkLMc0",
+      "title": "【関東天気急変】暴風・あられ・激しい雨　晴れから一転、歩行困難レベルの強風に警戒",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2027-01-01T14:17:36+09:00"
+    },
+    {
+      "id": "ogw_7XXPXeA",
+      "title": "【三が日の天気】強い冬型継続しUターンラッシュは立往生に警戒・関越道など高速道路で50cm超の新雪予想も",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2027-01-01T13:08:03+09:00"
+    },
+    {
       "id": "wOJOfcmrMQk",
       "title": "【元日大雪警戒】強い冬型の気圧配置で幕開け 西日本から平地でも積雪のおそれ（1月1日 最新雨雪情報）",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2027-01-01T09:30:31+09:00"
-    },
-    {
-      "id": "8CS3KDkGBiU",
-      "title": "【元旦の天気】日本海側は大雪や吹雪に警戒　次第に冬型の気圧配置が強まる",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2027-01-01T07:19:04+09:00"
-    },
-    {
-      "id": "aAtyY06CNVo",
-      "title": "【週間天気】元日から強い冬型で大雪警戒  三が日は風強くUターンラッシュに影響も",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-31T19:57:21+09:00"
-    },
-    {
-      "id": "uGhmKlOCzqI",
-      "title": "【元日は大荒れ警戒】日本海側で暴風雪・吹雪に警戒　交通機関への影響注意",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-31T16:34:22+09:00"
-    },
-    {
-      "id": "FPjNvYxxLDE",
-      "title": "【お正月の注意】お餅がのどに詰まったら？予防のポイントと正しい対処法を解説",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2026-12-31T12:56:14+09:00"
     }
   ],
-  "archives_checked_at": "2027-01-01T12:54:41+09:00"
+  "archives_checked_at": "2027-01-01T21:08:18+09:00"
 }
