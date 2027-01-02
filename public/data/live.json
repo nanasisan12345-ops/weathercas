@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-02T09:56:29+09:00",
+  "checked_at": "2027-01-02T16:28:25+09:00",
   "state": "listed",
   "video": {
-    "id": "WUItpf5tzxI",
-    "title": "【ライブ】最新天気ニュース・地震情報 2027年1月2日(土) ／正月2日目も寒波続く　日本海側は大雪・吹雪に警戒〈ウェザーニュースLiVEサンシャイン・松本真央／芳野達郎〉",
+    "id": "NXbzJXvknPQ",
+    "title": "【ライブ】最新天気ニュース・地震情報 2027年1月2日(土)／日本海側は引き続き大雪や吹雪に警戒〈ウェザーニュースLiVEアフタヌーン・白井ゆかり／本田竜也〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2027-01-01T04:48:19+09:00"
+    "published_at": "2027-01-01T09:31:23+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "EwED0hKc4p0",
+      "title": "【週間天気】仕事始め以降も冬型継続 7日頃は上空マイナス36℃の強い寒気で再び短時間大雪のおそれ",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2027-01-02T13:46:59+09:00"
+    },
+    {
+      "id": "7Je6OQdZrgk",
+      "title": "【短時間大雪】福島県に気象防災速報を発表・金山で6時間39cmの顕著な降雪　＜3日朝にかけて厳重警戒＞",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2027-01-02T10:36:02+09:00"
+    },
     {
       "id": "kHBE4d4vSbg",
       "title": "【大雪情報】北陸などであすにかけて積雪が1メートル近く増えるおそれ　車の立ち往生に警戒",
@@ -28,19 +40,7 @@
       "title": "【元日の暴風】なぜ関東で25m/s超の突風が吹き荒れたのか？天気図にない「寒冷前線」の正体",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2027-01-01T22:08:04+09:00"
-    },
-    {
-      "id": "CACFEss_pDw",
-      "title": "【週間天気予報】上空の寒気が再び南下へ この先冬の寒さが続く〈ウェザーニュース気象予報士解説〉",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2027-01-01T20:51:09+09:00"
-    },
-    {
-      "id": "1g0SqSLN4fM",
-      "title": "【Uターン直撃】高速道路の通行止め・鉄道の遅れに注意／日本海側を中心に大雪・暴風雪に警戒",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2027-01-01T16:11:51+09:00"
     }
   ],
-  "archives_checked_at": "2027-01-02T09:56:29+09:00"
+  "archives_checked_at": "2027-01-02T16:28:25+09:00"
 }

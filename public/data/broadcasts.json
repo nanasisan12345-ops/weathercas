@@ -4266,6 +4266,15 @@
       "forecaster_name": "芳野達郎",
       "video_id": "WUItpf5tzxI",
       "reference_url": null
+    },
+    {
+      "date_jst": "2027-01-02",
+      "slot_start_jst": "14:00",
+      "program": "アフタヌーン",
+      "caster_name": "白井ゆかり",
+      "forecaster_name": "本田竜也",
+      "video_id": "NXbzJXvknPQ",
+      "reference_url": null
     }
   ]
 }
