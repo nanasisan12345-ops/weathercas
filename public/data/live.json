@@ -1,16 +1,28 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-02T04:45:16+09:00",
+  "checked_at": "2027-01-02T09:56:29+09:00",
   "state": "listed",
   "video": {
-    "id": "NIuN1qQ1hSw",
-    "title": "【ライブ】最新天気ニュース・地震情報 2027年1月1日(金)23:00〜／〈ウェザーニュースLiVE〉",
+    "id": "WUItpf5tzxI",
+    "title": "【ライブ】最新天気ニュース・地震情報 2027年1月2日(土) ／正月2日目も寒波続く　日本海側は大雪・吹雪に警戒〈ウェザーニュースLiVEサンシャイン・松本真央／芳野達郎〉",
     "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-    "published_at": "2027-01-01T00:55:17+09:00"
+    "published_at": "2027-01-01T04:48:19+09:00"
   },
   "embed_allowed": true,
   "verification": "official_listing",
   "archives": [
+    {
+      "id": "kHBE4d4vSbg",
+      "title": "【大雪情報】北陸などであすにかけて積雪が1メートル近く増えるおそれ　車の立ち往生に警戒",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2027-01-02T08:40:33+09:00"
+    },
+    {
+      "id": "KzSforivFtw",
+      "title": "【大雪】北陸〜東北南部は24時間で50〜80cm増の予想 積雪急増や交通機関への影響に警戒",
+      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
+      "published_at": "2027-01-02T07:26:21+09:00"
+    },
     {
       "id": "bLytnuEyFq0",
       "title": "【元日の暴風】なぜ関東で25m/s超の突風が吹き荒れたのか？天気図にない「寒冷前線」の正体",
@@ -28,19 +40,7 @@
       "title": "【Uターン直撃】高速道路の通行止め・鉄道の遅れに注意／日本海側を中心に大雪・暴風雪に警戒",
       "source_url": "https://site.weathernews.jp/site/live/json/list.json",
       "published_at": "2027-01-01T16:11:51+09:00"
-    },
-    {
-      "id": "k8wT3JkLMc0",
-      "title": "【関東天気急変】暴風・あられ・激しい雨　晴れから一転、歩行困難レベルの強風に警戒",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2027-01-01T14:17:36+09:00"
-    },
-    {
-      "id": "ogw_7XXPXeA",
-      "title": "【三が日の天気】強い冬型継続しUターンラッシュは立往生に警戒・関越道など高速道路で50cm超の新雪予想も",
-      "source_url": "https://site.weathernews.jp/site/live/json/list.json",
-      "published_at": "2027-01-01T13:08:03+09:00"
     }
   ],
-  "archives_checked_at": "2027-01-02T04:45:16+09:00"
+  "archives_checked_at": "2027-01-02T09:56:29+09:00"
 }
